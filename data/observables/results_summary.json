@@ -1,0 +1,112 @@
+{
+  "mass_primitives": 103,
+  "adopted_masses": 92,
+  "confirmed_measurements": 6,
+  "updated_extrapolations": 5,
+  "derived_observables": 81,
+  "key_results": [
+    {
+      "observable_id": "Delta2n:77:124:updated",
+      "quantity": "Delta2n",
+      "Z": 77,
+      "N": 124,
+      "variant": "updated",
+      "value_keV": 796.487246889752,
+      "sigma_keV": 404.35258357924937,
+      "input_ids": "AME2020:199Ir;measured:201Ir;updated_extrapolation:203Ir"
+    },
+    {
+      "observable_id": "Delta2n:78:124:updated",
+      "quantity": "Delta2n",
+      "Z": 78,
+      "N": 124,
+      "variant": "updated",
+      "value_keV": 645.33098089183,
+      "sigma_keV": 54.99278923578344,
+      "input_ids": "AME2020:200Pt;AME2020:202Pt;measured:204Pt"
+    },
+    {
+      "observable_id": "Delta2n:79:124:updated",
+      "quantity": "Delta2n",
+      "Z": 79,
+      "N": 124,
+      "variant": "updated",
+      "value_keV": 815.980360307995,
+      "sigma_keV": 15.985993488695335,
+      "input_ids": "AME2020:201Au;AME2020:203Au;measured:205Au"
+    },
+    {
+      "observable_id": "Delta2n:77:126:updated",
+      "quantity": "Delta2n",
+      "Z": 77,
+      "N": 126,
+      "variant": "updated",
+      "value_keV": 3807.489376555124,
+      "sigma_keV": 943.6386465341506,
+      "input_ids": "measured:201Ir;updated_extrapolation:203Ir;updated_extrapolation:205Ir"
+    },
+    {
+      "observable_id": "Delta2n:78:126:updated",
+      "quantity": "Delta2n",
+      "Z": 78,
+      "N": 126,
+      "variant": "updated",
+      "value_keV": 3887.36603821634,
+      "sigma_keV": 301.647711033459,
+      "input_ids": "AME2020:202Pt;measured:204Pt;updated_extrapolation:206Pt"
+    },
+    {
+      "observable_id": "Delta2n:79:126:updated",
+      "quantity": "Delta2n",
+      "Z": 79,
+      "N": 126,
+      "variant": "updated",
+      "value_keV": 3896.96127938401,
+      "sigma_keV": 301.39378314803116,
+      "input_ids": "AME2020:203Au;measured:205Au;updated_extrapolation:207Au"
+    },
+    {
+      "observable_id": "Delta1n:79:126:updated",
+      "quantity": "Delta1n",
+      "Z": 79,
+      "N": 126,
+      "variant": "updated",
+      "value_keV": 3048.32425683526,
+      "sigma_keV": 29.990687689165924,
+      "input_ids": "measured:204Au;measured:205Au;measured:206Au"
+    },
+    {
+      "observable_id": "Delta1n:78:126:updated",
+      "quantity": "Delta1n",
+      "Z": 78,
+      "N": 126,
+      "variant": "updated",
+      "value_keV": 3207.55094584615,
+      "sigma_keV": 301.1967523347531,
+      "input_ids": "measured:203Pt;measured:204Pt;updated_extrapolation:205Pt"
+    },
+    {
+      "observable_id": "deltaVpn:79:126:updated",
+      "quantity": "deltaVpn",
+      "Z": 79,
+      "N": 126,
+      "variant": "updated",
+      "value_keV": 239.5698102919175,
+      "sigma_keV": 15.320811538165241,
+      "input_ids": "AME2020:202Pt;AME2020:203Au;measured:204Pt;measured:205Au"
+    },
+    {
+      "observable_id": "deltaVpn:80:126:updated",
+      "quantity": "deltaVpn",
+      "Z": 80,
+      "N": 126,
+      "variant": "updated",
+      "value_keV": 201.9902452229575,
+      "sigma_keV": 8.442118191437869,
+      "input_ids": "AME2020:202Pt;AME2020:204Hg;AME2020:206Hg;measured:204Pt"
+    }
+  ],
+  "uncertainty_convention": "Supplied standard uncertainties and recorded within-fit covariance; unreported covariances set to zero.",
+  "legacy_column": "uses_ame2026_extrapolated is retained for the upstream plotting API; it denotes the dated extrapolation CSV selected for this run.",
+  "electronic_correction": "Inputs are atomic masses; no additional electron correction enters these filters."
+}

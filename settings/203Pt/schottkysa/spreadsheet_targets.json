@@ -1,0 +1,52 @@
+[
+  {
+    "label": "$^{203}$Au$^{77+}$",
+    "ods_row": 2,
+    "fit_index": 0,
+    "fit_label": "203Au77+ and 203Hg77+ triplet",
+    "component": 0,
+    "harmonic_divisor": 213,
+    "frequency_hz": 1937373.042109236,
+    "uncertainty_hz": 0.008651255068437272
+  },
+  {
+    "label": "$^{203}$Hg$^{77+}$",
+    "ods_row": 3,
+    "fit_index": 0,
+    "fit_label": "203Au77+ and 203Hg77+ triplet",
+    "component": 1,
+    "harmonic_divisor": 213,
+    "frequency_hz": 1937384.2829586486,
+    "uncertainty_hz": 0.019252793988355162
+  },
+  {
+    "label": "$^{203}$Pt$^{77+}$",
+    "ods_row": 4,
+    "fit_index": 2,
+    "fit_label": "203Pt77+ isomer and ground state",
+    "component": 1,
+    "harmonic_divisor": 213,
+    "frequency_hz": 1937355.493753029,
+    "uncertainty_hz": 0.04683801584060899
+  },
+  {
+    "label": "$^{206}$Hg$^{78+}$",
+    "ods_row": 5,
+    "fit_index": 1,
+    "fit_label": "206Hg78+ and 206Tl78+ quartet",
+    "component": 1,
+    "harmonic_divisor": 214,
+    "frequency_hz": 1935615.1149863175,
+    "uncertainty_hz": 0.010807436212072854
+  },
+  {
+    "label": "$^{206}$Tl$^{78+}$",
+    "ods_row": 6,
+    "fit_index": 1,
+    "fit_label": "206Hg78+ and 206Tl78+ quartet",
+    "component": 2,
+    "harmonic_divisor": 214,
+    "frequency_hz": 1935621.8608507179,
+    "uncertainty_hz": 0.017878243977365135
+  }
+]

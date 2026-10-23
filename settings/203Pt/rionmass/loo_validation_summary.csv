@@ -1,0 +1,2 @@
+N,n_excluded,loo_anchor_species,loo_anchor_policy,p,dof,center_residuals,chi2_raw,red_chi2_raw,normalized_chi_raw,extra_sys_keV,chi2_with_sys,red_chi2_with_sys,normalized_chi_with_sys,weighted_mean_residual_keV,weighted_mean_error_keV,electronic_uncertainty_complete
+4,0,(),retain_in_training,2,2,False,17.13098450677825,8.565492253389126,2.926686223938112,16.48219281792953,1.9999999999999298,0.9999999999999649,0.9999999999999825,-0.0025739141666532256,3.8126931892753424,True

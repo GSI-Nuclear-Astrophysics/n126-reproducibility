@@ -1,0 +1,5 @@
+species_id,nuclide,reference_is_custom,reference_mass_source,ME_reference_gs_keV,ME_reference_gs_err_keV,ME_reference_state_keV,ME_reference_state_err_keV,ME_AME_gs_keV,ME_AME_gs_err_keV,ME_AME_state_keV,ME_AME_state_err_keV
+201Pt76+,201Pt,True,Custom: Stage I: RionMASS_01_201Pt_determination/config.json,-23820.111,4.003,-23820.111,4.003,-23740.705,50.103,-23740.705,50.103
+201Au76+,201Au,False,AME2020,-26400.705,3.218,-26400.705,3.218,-26400.705,3.218,-26400.705,3.218
+206Hg78+,206Hg,False,AME2020,-20945.728,20.441,-20945.728,20.441,-20945.728,20.441,-20945.728,20.441
+206Tl78+,206Tl,False,AME2020,-22253.293,1.286,-22253.293,1.286,-22253.293,1.286,-22253.293,1.286

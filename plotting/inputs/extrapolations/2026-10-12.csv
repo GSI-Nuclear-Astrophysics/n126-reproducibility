@@ -1,0 +1,6 @@
+Z,N,A,nuclide,ME_keV,sigma_keV,extrapolated,source
+77,126,203,203Ir,-14950,400,True,"Author-provided updated extrapolation, 2026-10-12"
+77,128,205,205Ir,-6020,500,True,"Author-provided updated extrapolation, 2026-10-12"
+78,127,205,205Pt,-13220,300,True,"Author-provided updated extrapolation, 2026-10-12"
+78,128,206,206Pt,-9700,300,True,"Author-provided updated extrapolation, 2026-10-12"
+79,128,207,207Au,-11100,300,True,"Author-provided updated extrapolation, 2026-10-12"

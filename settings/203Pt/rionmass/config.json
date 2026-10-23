@@ -1,0 +1,407 @@
+{
+  "ods": {
+    "filename": "../203Pt.ods",
+    "sheet_index": 0,
+    "exclusion_list": [],
+    "unmeasured_list": [
+      "203Pt77+"
+    ],
+    "observable": "frequency",
+    "harmonic": null,
+    "revname": null,
+    "header": true
+  },
+  "calibration": {
+    "elbien_source": "nist",
+    "elbien_path": null,
+    "nist_cache_path": null,
+    "isomer_excitation_energy": {
+      "207mTl": [
+        1.34818,
+        0.00016
+      ],
+      "206mTl": [
+        2.6431,
+        0.00018
+      ]
+    },
+    "p": 2,
+    "iterationMax": 200,
+    "tol": 1e-14,
+    "compare_orders": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "electronic_inputs": {
+      "labels": [
+        "B(Z=78,n=1)",
+        "B(Z=78,n=78)",
+        "B(Z=79,n=1)",
+        "B(Z=79,n=2)",
+        "B(Z=79,n=79)",
+        "B(Z=80,n=2)",
+        "B(Z=80,n=3)",
+        "B(Z=80,n=80)",
+        "B(Z=81,n=3)",
+        "B(Z=81,n=81)"
+      ],
+      "values_MeV": [
+        0.09065983999999999,
+        0.5009,
+        0.09325462,
+        0.1847704,
+        0.5171,
+        0.1900229,
+        0.213567,
+        0.5339,
+        0.21960939999999998,
+        0.5509
+      ],
+      "covariance_MeV2": [
+        [
+          2.89e-14,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1e-06,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          4.0000000000000006e-14,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.6000000000000003e-13,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.21e-06,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.6000000000000003e-13,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.5e-13,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.4399999999999998e-06,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.5e-13,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.96e-06
+        ]
+      ],
+      "ions": [
+        [
+          78,
+          77
+        ],
+        [
+          79,
+          77
+        ],
+        [
+          79,
+          78
+        ],
+        [
+          80,
+          77
+        ],
+        [
+          80,
+          78
+        ],
+        [
+          81,
+          78
+        ]
+      ],
+      "response": [
+        [
+          -1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          1.0
+        ]
+      ],
+      "source": "nist total binding energies; unspecified covariance is unknown; primitive errors assumed independent"
+    },
+    "electronic_inputs_path": null,
+    "electronic_assume_independent": false,
+    "electronic_method": "fixed_weights",
+    "electronic_step_MeV": 0.001,
+    "electronic_workers": 1,
+    "loo_anchor_species": [],
+    "loo_anchor_policy": "retain_in_training",
+    "reference_mass_overrides": {}
+  },
+  "schema_version": 2,
+  "software": "RionMASS",
+  "software_version": "1.0.1",
+  "created_utc": "2026-10-23T13:17:57.678106+00:00",
+  "environment": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "pandas": "2.3.3"
+  },
+  "inputs": {
+    "ods": {
+      "path": "../203Pt.ods",
+      "sha256": "f800e6c4aac8545bba6f0e88d33ca9fbc1a79ec57852f4e75cab5d8049f83f4c"
+    }
+  },
+  "ame2020_inputs": [
+    {
+      "Element": "203Au",
+      "Z": 79,
+      "A": 203,
+      "ME (keV)": -23143.444,
+      "ME_error (keV)": 3.083
+    },
+    {
+      "Element": "203Hg",
+      "Z": 80,
+      "A": 203,
+      "ME (keV)": -25269.203,
+      "ME_error (keV)": 1.63
+    },
+    {
+      "Element": "203Pt",
+      "Z": 78,
+      "A": 203,
+      "ME (keV)": -19510.0,
+      "ME_error (keV)": 200.0
+    },
+    {
+      "Element": "206Hg",
+      "Z": 80,
+      "A": 206,
+      "ME (keV)": -20945.728,
+      "ME_error (keV)": 20.441
+    },
+    {
+      "Element": "206Tl",
+      "Z": 81,
+      "A": 206,
+      "ME (keV)": -22253.293,
+      "ME_error (keV)": 1.286
+    }
+  ],
+  "verification": {
+    "coefficients": [
+      2.638125374535263,
+      -0.002363138659762129
+    ],
+    "extra_sys_keV": 16.48219281792953,
+    "unknowns": [
+      {
+        "species_id": "203Pt77+",
+        "ME_state_keV": -19851.94309237019,
+        "ME_stat_err_keV": 9.346584477524031,
+        "ME_conditional_err_keV": 18.947857965556448,
+        "ME_electronic_err_keV": 1.2818829098214934,
+        "ME_total_err_keV": 18.991170192418195,
+        "Delta_ME_state_keV": -341.94309237019024
+      }
+    ],
+    "loo": [
+      {
+        "species_id": "203Au77+",
+        "Delta_ME_state_keV": 16.057701109068148,
+        "Delta_ME_reference_keV": 16.057701109065903,
+        "reference_mass_source": "AME2020",
+        "ME_reference_state_keV": -23143.444,
+        "ME_reference_state_err_keV": 3.083,
+        "loo_sigma_no_extra_keV": 5.562692503975041,
+        "used_for_extra_scatter": true
+      },
+      {
+        "species_id": "203Hg77+",
+        "Delta_ME_state_keV": -16.16351485060295,
+        "Delta_ME_reference_keV": -16.163514850603633,
+        "reference_mass_source": "AME2020",
+        "ME_reference_state_keV": -25269.203,
+        "ME_reference_state_err_keV": 1.63,
+        "loo_sigma_no_extra_keV": 5.598600705386357,
+        "used_for_extra_scatter": true
+      },
+      {
+        "species_id": "206Hg78+",
+        "Delta_ME_state_keV": -10.83152191253248,
+        "Delta_ME_reference_keV": -10.831521912532338,
+        "reference_mass_source": "AME2020",
+        "ME_reference_state_keV": -20945.728,
+        "ME_reference_state_err_keV": 20.441,
+        "loo_sigma_no_extra_keV": 20.963410786285017,
+        "used_for_extra_scatter": true
+      },
+      {
+        "species_id": "206Tl78+",
+        "Delta_ME_state_keV": 9.239529494690942,
+        "Delta_ME_reference_keV": 9.239529494692533,
+        "reference_mass_source": "AME2020",
+        "ME_reference_state_keV": -22253.293,
+        "ME_reference_state_err_keV": 1.286,
+        "loo_sigma_no_extra_keV": 20.871277352481833,
+        "used_for_extra_scatter": true
+      }
+    ]
+  }
+}

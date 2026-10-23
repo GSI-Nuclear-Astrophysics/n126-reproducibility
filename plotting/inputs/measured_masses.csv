@@ -1,0 +1,6 @@
+species_id,Z,N,A,nuclide,ME_keV,sigma_keV,role,source
+203Pt77+,78,125,203,203Pt,-19851.94309237019,18.991170192418195,main,settings/203Pt/rionmass/unknown_masses_polynomial.csv
+204Au77+,79,125,204,204Au,-20638.976952077363,2.619756611176526,main,settings/204AuPt/rionmass/unknown_masses_polynomial.csv
+204Pt77+,78,126,204,204Pt,-18139.74701910817,9.471260102610385,main,settings/204AuPt/rionmass/unknown_masses_polynomial.csv
+205Au77+,79,126,205,205Au,-19070.202639692005,14.393641228702682,main,settings/205Au77/rionmass/unknown_masses_polynomial.csv
+206Au78+,79,127,206,206Au,-14453.104070471387,7.991907912685603,main,settings/206Au/rionmass/unknown_masses_polynomial.csv

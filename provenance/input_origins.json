@@ -1,0 +1,765 @@
+{
+  "description": "Files selected from the final analysis collection. Paths were normalized for this repository; derived outputs were regenerated with the recorded releases. Current distributed file hashes are in files.json.",
+  "files": {
+    "settings/203Pt/203Pt.ods": {
+      "source": "203Pt/203Pt.ods",
+      "source_sha256": "f800e6c4aac8545bba6f0e88d33ca9fbc1a79ec57852f4e75cab5d8049f83f4c"
+    },
+    "settings/203Pt/schottkysa/input_spectrum.npz": {
+      "source": "203Pt/SchottkySA_minimal/input_spectrum.npz",
+      "source_sha256": "a4af71fe5bed727931b24f25876a414c47be832f59481b35e72f95e98eae8cb7"
+    },
+    "settings/203Pt/schottkysa/spreadsheet_targets.json": {
+      "source": "203Pt/SchottkySA_minimal/spreadsheet_targets.json",
+      "source_sha256": "64ed92e293f2f86ac177d47b3c037eaa3436962e6a04ed179712d47786f82377"
+    },
+    "settings/203Pt/schottkysa/expected_fit_rows.json": {
+      "source": "203Pt/SchottkySA_minimal/expected_fit_rows.json",
+      "source_sha256": "47c9f536b3e2f2af56289af154bc2bebf5be74b5d12bdac6ec89ec522651d5ac"
+    },
+    "settings/203Pt/schottkysa/config.toml": {
+      "source": "203Pt/SchottkySA_minimal/config.toml",
+      "source_sha256": "ed0e9112fff8859a749980f334a1f9bda5a07ebbd413f4f7d2f73a3306bf1a48",
+      "changes": "Portable input path only."
+    },
+    "settings/203Pt/rionmass/calibrant_fit_table.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/calibrant_fit_table.csv",
+      "source_sha256": "4edf7809d3f406d43599a8a84db6d06bf52dc580e56f86fdb9b1ca6250a2dd24"
+    },
+    "settings/203Pt/rionmass/electronic_corrections.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/electronic_corrections.csv",
+      "source_sha256": "d073c38a95d7b3145fc1de7c66900615ad770c12d7a721321247fb2e311290df"
+    },
+    "settings/203Pt/rionmass/electronic_input_covariance_MeV2.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/electronic_input_covariance_MeV2.csv",
+      "source_sha256": "7a3bf0a7d9712dbc8def35760a1e1f9404751d375ff804885947e6a9c7102ea2"
+    },
+    "settings/203Pt/rionmass/electronic_mass_covariance_keV2.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/electronic_mass_covariance_keV2.csv",
+      "source_sha256": "c2cb77660dd4b82d11a3f1851bc1a4507c28989927c145ecdcb4d6ac9d7609d4"
+    },
+    "settings/203Pt/rionmass/electronic_mass_jacobian_keV_per_MeV.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/electronic_mass_jacobian_keV_per_MeV.csv",
+      "source_sha256": "437dfc3bef6d2d44c20d8335dded1ecb5493d5a769a359178f48cbdebbc60798"
+    },
+    "settings/203Pt/rionmass/electronic_mass_polynomial_cross_covariance.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/electronic_mass_polynomial_cross_covariance.csv",
+      "source_sha256": "4462f07fb2ccbb2e6182483c13092678ea250e7dcc202be88ddb7833db4545a6"
+    },
+    "settings/203Pt/rionmass/electronic_polynomial_covariance.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/electronic_polynomial_covariance.csv",
+      "source_sha256": "b7e06ba617d8c15d369cafa3f4d3fcbff4bd099a01917c8719de613cf8689436"
+    },
+    "settings/203Pt/rionmass/electronic_primitives.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/electronic_primitives.csv",
+      "source_sha256": "ebb8ef0cf1ec84145c8dd5659ec4e039fad4c37b97a2bdf7b779e2604939ad67"
+    },
+    "settings/203Pt/rionmass/final_mass_results.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/final_mass_results.csv",
+      "source_sha256": "853003c5602e2f876d6c19263c0506c95526431d6386a45aa3c0d65add29f9b0"
+    },
+    "settings/203Pt/rionmass/flow_of_information_coefficients.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/flow_of_information_coefficients.csv",
+      "source_sha256": "ac78f6f0d90adedd560449a7e13ae8faff834896918426427df07de851691808"
+    },
+    "settings/203Pt/rionmass/leave_one_out_with_extra_sys.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/leave_one_out_with_extra_sys.csv",
+      "source_sha256": "50d9cb55780f650e878de2ef3ebaad96fffb4dfacd56f4897d0604e42b488458"
+    },
+    "settings/203Pt/rionmass/leave_one_out_without_extra_sys.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/leave_one_out_without_extra_sys.csv",
+      "source_sha256": "1a77dcb1571267d44422d924298ca945504a8215d64c370169ebd6e0950fd702"
+    },
+    "settings/203Pt/rionmass/loo_electronic_covariance_keV2.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/loo_electronic_covariance_keV2.csv",
+      "source_sha256": "025c781bac3354e297c514c143206993f83cee9c78bc4b9af71e96d3da68f0f9"
+    },
+    "settings/203Pt/rionmass/loo_reference_results.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/loo_reference_results.csv",
+      "source_sha256": "0614af92263fc89049802239d342634179e17eecac30edc5c72779578f4ff69d"
+    },
+    "settings/203Pt/rionmass/loo_validation_summary.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/loo_validation_summary.csv",
+      "source_sha256": "02416414d942d2d6e84bd87fd711dced54cd64dc5b6805b4d9153aa01d70f39d"
+    },
+    "settings/203Pt/rionmass/mass_covariance_conditional_keV2.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/mass_covariance_conditional_keV2.csv",
+      "source_sha256": "661376a3fbbc0ed3a129f7688e6351be645f9ae14f87a6c304aad4ffb4d51b92"
+    },
+    "settings/203Pt/rionmass/mass_covariance_keV2.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/mass_covariance_keV2.csv",
+      "source_sha256": "1120133af61e78e76183d43877c974c1a4f8a774ba771569554911432cdae95f"
+    },
+    "settings/203Pt/rionmass/polynomial_correlation.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/polynomial_correlation.csv",
+      "source_sha256": "cd536c0fda891ac011e308dde4d47ae58597ccacade5c6eb757c19fa43c24cb2"
+    },
+    "settings/203Pt/rionmass/polynomial_covariance.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/polynomial_covariance.csv",
+      "source_sha256": "edbc1b7701967e3c57bb114f2b5cada403dbbdc6e70bc4f84be57cc0e59a87e3"
+    },
+    "settings/203Pt/rionmass/polynomial_order_comparison.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/polynomial_order_comparison.csv",
+      "source_sha256": "28c33935433afd82a21a0bca47af4fd0a0e21b1362597fb2d2ecf294067b477f"
+    },
+    "settings/203Pt/rionmass/polynomial_parameters.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/polynomial_parameters.csv",
+      "source_sha256": "04580cbaacbf173879039f3cb6668a00cfe5d73d162184b46484b42a5c99b685"
+    },
+    "settings/203Pt/rionmass/prediction_influence_203Pt77p.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/prediction_influence_203Pt77p.csv",
+      "source_sha256": "fadf00b4deb6ec3c0f6181bba404cee29299ec1f3752fdf074ae40d138ed7c15"
+    },
+    "settings/203Pt/rionmass/reference_mass_inputs.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/reference_mass_inputs.csv",
+      "source_sha256": "2a76ccfb16e0732456a277fc57c7f1cc08beb277546a9598ec4828f90a260838"
+    },
+    "settings/203Pt/rionmass/unknown_masses_polynomial.csv": {
+      "source": "203Pt/2026-10-20_RionMASS_CONFIG/unknown_masses_polynomial.csv",
+      "source_sha256": "0eebcc494491e5f99de447c35a1547e3854f4b5f4c6535ad04c3bcf3533dc22b"
+    },
+    "settings/204AuPt/204AuPt.ods": {
+      "source": "204AuPt/204AuPt.ods",
+      "source_sha256": "cbdc0465d179998f4345623a4a657aa194330536829e24fcaf48b66a3a6fc790"
+    },
+    "settings/204AuPt/schottkysa/input_spectrum.npz": {
+      "source": "204AuPt/SchottkySA_minimal/input_spectrum.npz",
+      "source_sha256": "41662a55591ea12cf3eda09f51f7ea0a23760a0b2f3538ceb916c7b7b0e36218"
+    },
+    "settings/204AuPt/schottkysa/spreadsheet_targets.json": {
+      "source": "204AuPt/SchottkySA_minimal/spreadsheet_targets.json",
+      "source_sha256": "5c05165a32a00c1e17756fc795ee0fbc762d5d5879396241cdc03114420ce8e6"
+    },
+    "settings/204AuPt/schottkysa/expected_fit_rows.json": {
+      "source": "204AuPt/SchottkySA_minimal/expected_fit_rows.json",
+      "source_sha256": "453aafe97807650d22ea8bd236c19bded7e5a30e974996f3f92d2ba143de9202"
+    },
+    "settings/204AuPt/schottkysa/config.toml": {
+      "source": "204AuPt/SchottkySA_minimal/config.toml",
+      "source_sha256": "b86cf312ebc2eb37be6bbdd73b9df8e02c2650ef5471b7512c5cca442f3b8d14",
+      "changes": "Portable input path; current 1.1.0 verification rows for 204AuPt."
+    },
+    "settings/204AuPt/rionmass/calibrant_fit_table.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/calibrant_fit_table.csv",
+      "source_sha256": "1c5893c5fab6f57d3b0465d52ce1081cc9fefcce74a2fbcd61532ae5a98e4d2b"
+    },
+    "settings/204AuPt/rionmass/electronic_corrections.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/electronic_corrections.csv",
+      "source_sha256": "5297000c02c3ebd5b3bf1b356bb2551fcc95dd44642f98ebcb3c892adf0cd0c9"
+    },
+    "settings/204AuPt/rionmass/electronic_input_covariance_MeV2.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/electronic_input_covariance_MeV2.csv",
+      "source_sha256": "e407351adb250a25377d5568056a1010ed1975fc562f9a70c2c25a3d656a5743"
+    },
+    "settings/204AuPt/rionmass/electronic_mass_covariance_keV2.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/electronic_mass_covariance_keV2.csv",
+      "source_sha256": "96d84a29ea374d50c33faa5f6c40f426a72f9e0b57a80801e8e60574fd3a2d83"
+    },
+    "settings/204AuPt/rionmass/electronic_mass_jacobian_keV_per_MeV.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/electronic_mass_jacobian_keV_per_MeV.csv",
+      "source_sha256": "d039d696bc60bd89e53c75e5bad6be09cd20be13195894537638198c490d2478"
+    },
+    "settings/204AuPt/rionmass/electronic_mass_polynomial_cross_covariance.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/electronic_mass_polynomial_cross_covariance.csv",
+      "source_sha256": "a4ef9f17031a028727bce8526b1f9e5024d30f48d4a4b43f2c21b388cdd648ef"
+    },
+    "settings/204AuPt/rionmass/electronic_polynomial_covariance.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/electronic_polynomial_covariance.csv",
+      "source_sha256": "13728ce68009ab7f2096526a4de615e631329e33f6b089857b0e5027210f6f92"
+    },
+    "settings/204AuPt/rionmass/electronic_primitives.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/electronic_primitives.csv",
+      "source_sha256": "b326d8f34234f8cacbfc06e3b7f98999064008fb92b726900346359bbd9d0c30"
+    },
+    "settings/204AuPt/rionmass/final_mass_results.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/final_mass_results.csv",
+      "source_sha256": "ceb01cae90137e4e6ba493c31391d285f94316fffeb303a675df6843970aa356"
+    },
+    "settings/204AuPt/rionmass/flow_of_information_coefficients.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/flow_of_information_coefficients.csv",
+      "source_sha256": "de8129747567c1030e08fbae701aabdfdc7c0838a404c61c788cd35b588cba5d"
+    },
+    "settings/204AuPt/rionmass/leave_one_out_with_extra_sys.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/leave_one_out_with_extra_sys.csv",
+      "source_sha256": "af9c6fe2a6313431bcdb6295b5a1f9fa4842740cd995d8d628b4c0ed3577074e"
+    },
+    "settings/204AuPt/rionmass/leave_one_out_without_extra_sys.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/leave_one_out_without_extra_sys.csv",
+      "source_sha256": "8e08a170d2b8dceb018666a6b91d2224e364429728569f17afb66b1a8f95018d"
+    },
+    "settings/204AuPt/rionmass/loo_electronic_covariance_keV2.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/loo_electronic_covariance_keV2.csv",
+      "source_sha256": "ce90980a108462787529b4e9c6a6788d7ac22ab9d91f49e31e47d5dc336adf53"
+    },
+    "settings/204AuPt/rionmass/loo_reference_results.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/loo_reference_results.csv",
+      "source_sha256": "bd2dc9194ed18abda905bdf9cff7746e8146a29b764f26d02a24bca56b54cb24"
+    },
+    "settings/204AuPt/rionmass/loo_validation_summary.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/loo_validation_summary.csv",
+      "source_sha256": "7bae5f1a55f26ca131e45f1b81cbc4cd96ce9cc682d29d58defa35b4541a79a7"
+    },
+    "settings/204AuPt/rionmass/mass_covariance_conditional_keV2.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/mass_covariance_conditional_keV2.csv",
+      "source_sha256": "d4fbf928b2a04b59af42edda02b7f15fcf0400ad8910b45e3dbbebc31188ea98"
+    },
+    "settings/204AuPt/rionmass/mass_covariance_keV2.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/mass_covariance_keV2.csv",
+      "source_sha256": "c677a5cb2ecb7294765fa6a1348272f5fbc4b7ee076b93cf03bfea9c4be7ae38"
+    },
+    "settings/204AuPt/rionmass/polynomial_correlation.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/polynomial_correlation.csv",
+      "source_sha256": "709e69b249d9df84184649e395c15ed473ac2368e2f72658f43796dea3230d12"
+    },
+    "settings/204AuPt/rionmass/polynomial_covariance.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/polynomial_covariance.csv",
+      "source_sha256": "5801ab626fb599f5403640f82a31b15e6bece7e468ff49b0966d9fcf1e958508"
+    },
+    "settings/204AuPt/rionmass/polynomial_order_comparison.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/polynomial_order_comparison.csv",
+      "source_sha256": "d5383869aa685dd47a417ff1d872037c1b54d52498c42ec507e97ab4380b586d"
+    },
+    "settings/204AuPt/rionmass/polynomial_parameters.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/polynomial_parameters.csv",
+      "source_sha256": "9a1bd30f07e60645a177c3d9180a87a498c9af690bb4fb2460f1260bd32c2564"
+    },
+    "settings/204AuPt/rionmass/prediction_influence_204Au77p.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/prediction_influence_204Au77p.csv",
+      "source_sha256": "5a832f4d1eb481baa28ea43f0a759be4fd3ba7821116747aa863bccddd758844"
+    },
+    "settings/204AuPt/rionmass/prediction_influence_204Pt77p.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/prediction_influence_204Pt77p.csv",
+      "source_sha256": "14ef1b229ed3062549c8160e43e4301a05db0f3b2e893dd75a3e39eefd6e114c"
+    },
+    "settings/204AuPt/rionmass/reference_mass_inputs.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/reference_mass_inputs.csv",
+      "source_sha256": "8b9d926b9ef0572211449407a52d17ad0f3b6cb7b9889c523c95dcf7a24756b9"
+    },
+    "settings/204AuPt/rionmass/unknown_masses_polynomial.csv": {
+      "source": "204AuPt/2026-10-20_RionMASS_CONFIG_204AuPt/unknown_masses_polynomial.csv",
+      "source_sha256": "542cff52cfa68216323bbfadc6183c19a051023a3fd901d50a0bd39f16b3e9b0"
+    },
+    "settings/205Au77/205Au77.ods": {
+      "source": "205Au77/205Au77.ods",
+      "source_sha256": "6ea30624f51a4fcc9c1f50a14d906679a864e40003b6b894d8d9e4bc39581571"
+    },
+    "settings/205Au77/schottkysa/input_spectrum.npz": {
+      "source": "205Au77/SchottkySA_minimal/input_spectrum.npz",
+      "source_sha256": "07c956002b170de983ecdec011d5df797466bee0ce6d83799ef44f9c14eb2551"
+    },
+    "settings/205Au77/schottkysa/spreadsheet_targets.json": {
+      "source": "205Au77/SchottkySA_minimal/spreadsheet_targets.json",
+      "source_sha256": "15dd46a0e632c8fbd307fef0f8ca013b2fdcf503d0f680b0289170b2de636f75"
+    },
+    "settings/205Au77/schottkysa/expected_fit_rows.json": {
+      "source": "205Au77/SchottkySA_minimal/expected_fit_rows.json",
+      "source_sha256": "6ab1c2fdf4deb9846c86c2bb7008495e8a9f76cf4751e4fa20f54e47b0569060"
+    },
+    "settings/205Au77/schottkysa/config.toml": {
+      "source": "205Au77/SchottkySA_minimal/config.toml",
+      "source_sha256": "cde506f12d6f509c8fda73650b0dc6d5072384097156cbf2d141d316f76c431e",
+      "changes": "Portable input path only."
+    },
+    "settings/205Au77/rionmass/calibrant_fit_table.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/calibrant_fit_table.csv",
+      "source_sha256": "713f6514a4baf86a1646c12202b0e5520f256d203899ff9cfcd367174f9d1cd8"
+    },
+    "settings/205Au77/rionmass/electronic_corrections.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/electronic_corrections.csv",
+      "source_sha256": "fe780a856b5c961ae389075a58eca728e17cebc267bd80db08f57493627b27b0"
+    },
+    "settings/205Au77/rionmass/electronic_input_covariance_MeV2.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/electronic_input_covariance_MeV2.csv",
+      "source_sha256": "8ff7728f4f8389ef6757b2970bdbb75f6e4ceff8d4f3267a5a55b4327561b056"
+    },
+    "settings/205Au77/rionmass/electronic_mass_covariance_keV2.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/electronic_mass_covariance_keV2.csv",
+      "source_sha256": "3207771b67fe2c351ccc835c5c599dfb0d30f711a00f68c37592dc0f26dbdb30"
+    },
+    "settings/205Au77/rionmass/electronic_mass_jacobian_keV_per_MeV.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/electronic_mass_jacobian_keV_per_MeV.csv",
+      "source_sha256": "5065c9865a433014ff89d27f17793b8a8cd45e0966249ec75586207bead2b24d"
+    },
+    "settings/205Au77/rionmass/electronic_mass_polynomial_cross_covariance.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/electronic_mass_polynomial_cross_covariance.csv",
+      "source_sha256": "3b2a886ea52e9954c7eb3c5812fd3233a041b0f8a4fc6e902ee3fa70977adbae"
+    },
+    "settings/205Au77/rionmass/electronic_polynomial_covariance.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/electronic_polynomial_covariance.csv",
+      "source_sha256": "edf8e8dabfa71f532282d07487fa69f35a19cf8e568244b168a2630aed59cabd"
+    },
+    "settings/205Au77/rionmass/electronic_primitives.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/electronic_primitives.csv",
+      "source_sha256": "9f11a533a123a50b45fed61e8b6888d81c9e6b751fba787933864b32481dd02f"
+    },
+    "settings/205Au77/rionmass/final_mass_results.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/final_mass_results.csv",
+      "source_sha256": "1834c6b14d3864580d162dcb406f19cf3536f3b45a0473f7cb2e0a14c6f52907"
+    },
+    "settings/205Au77/rionmass/flow_of_information_coefficients.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/flow_of_information_coefficients.csv",
+      "source_sha256": "3cca9954bbdbf9f6e3e28015a138b2f2cebba7d0ac0e12cc7262952948035077"
+    },
+    "settings/205Au77/rionmass/leave_one_out_with_extra_sys.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/leave_one_out_with_extra_sys.csv",
+      "source_sha256": "2aa55125c843d8973be8899296c4ac3a8d30be44ed65025017b7ce6532dc9681"
+    },
+    "settings/205Au77/rionmass/leave_one_out_without_extra_sys.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/leave_one_out_without_extra_sys.csv",
+      "source_sha256": "c4c4b0affa1a2061af0143ec5bd54b058c89b96c4c7b19cfcdef0f278375d763"
+    },
+    "settings/205Au77/rionmass/loo_electronic_covariance_keV2.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/loo_electronic_covariance_keV2.csv",
+      "source_sha256": "b618dae38566711360d5d420d8b72a88eb84a24315c5697b6ccb3cdc5c4760d2"
+    },
+    "settings/205Au77/rionmass/loo_reference_results.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/loo_reference_results.csv",
+      "source_sha256": "6dba3d61f0bd5fbacb9fee3d45cebb7ce533295e145b250d9f356d918dee76e4"
+    },
+    "settings/205Au77/rionmass/loo_validation_summary.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/loo_validation_summary.csv",
+      "source_sha256": "fcf3108a0d8e726ff8e87f26da77af599476107f2c01de66ea181384ba806750"
+    },
+    "settings/205Au77/rionmass/mass_covariance_conditional_keV2.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/mass_covariance_conditional_keV2.csv",
+      "source_sha256": "49c104652dc401ddd85abddc6495843558533830e5e25e741588d93d240acd1f"
+    },
+    "settings/205Au77/rionmass/mass_covariance_keV2.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/mass_covariance_keV2.csv",
+      "source_sha256": "196f2f9b105eba996a6224dd39cf8a4a4cf105a5e0a8e88065f2ac00869944d4"
+    },
+    "settings/205Au77/rionmass/polynomial_correlation.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/polynomial_correlation.csv",
+      "source_sha256": "d36d7dbfe4b34d92d4068f1937bac001f15277c79a7388ff0a75258334081c1c"
+    },
+    "settings/205Au77/rionmass/polynomial_covariance.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/polynomial_covariance.csv",
+      "source_sha256": "2df85161eb4c5b50c776c6d937ac76e99d962a354cabd19353b3dfd882adebdd"
+    },
+    "settings/205Au77/rionmass/polynomial_order_comparison.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/polynomial_order_comparison.csv",
+      "source_sha256": "77c976260052a864b19c45aedc87dc2aa1aa8ef43cd4fc9d562566a30354b8ce"
+    },
+    "settings/205Au77/rionmass/polynomial_parameters.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/polynomial_parameters.csv",
+      "source_sha256": "e16dfcac206dff79d0cb945abfc41ed90c38e0ec0b891d88db7efce13a741249"
+    },
+    "settings/205Au77/rionmass/prediction_influence_205Au77p.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/prediction_influence_205Au77p.csv",
+      "source_sha256": "2108a9e039ea9248b7a3e02b51f6dbd9e794f6d77d91cfb80f2a50da8b1372d1"
+    },
+    "settings/205Au77/rionmass/prediction_influence_205mAu77p.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/prediction_influence_205mAu77p.csv",
+      "source_sha256": "1c54527f6e0c2a47f0c689de7ff05fa372dadd927b52b37b7c9ad9c48cb1aacf"
+    },
+    "settings/205Au77/rionmass/reference_mass_inputs.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/reference_mass_inputs.csv",
+      "source_sha256": "9755ad07aa414400beccfa0dc90a69608ab8a1f3c893d1b6d23527245b9ece3a"
+    },
+    "settings/205Au77/rionmass/unknown_masses_polynomial.csv": {
+      "source": "205Au77/2026-10-20_RionMASS_CONFIG-205Au77/unknown_masses_polynomial.csv",
+      "source_sha256": "df811a80f057dfb984acff58db17d87a369de3125dad651d18b9b02233a65957"
+    },
+    "settings/206Au/206Au.ods": {
+      "source": "206Au/206Au.ods",
+      "source_sha256": "7a4f93ecb22963219486446498ebfd58ba3d08f3ff2fd84c62ebe907c732e2c3"
+    },
+    "settings/206Au/schottkysa/input_spectrum.npz": {
+      "source": "206Au/SchottkySA_minimal/input_spectrum.npz",
+      "source_sha256": "12346886d799dcafad30d91a5792a673fac95eba018cd23bd0f885b5cd423312"
+    },
+    "settings/206Au/schottkysa/spreadsheet_targets.json": {
+      "source": "206Au/SchottkySA_minimal/spreadsheet_targets.json",
+      "source_sha256": "56f499753671aa2d96262bceda96db4a9a853865e877c55fc816375e48ca4191"
+    },
+    "settings/206Au/schottkysa/expected_fit_rows.json": {
+      "source": "206Au/SchottkySA_minimal/expected_fit_rows.json",
+      "source_sha256": "e9d999050c83aaeb9997fdab6e9b826051bd95c01a496a22eb89b14bb39f3ecd"
+    },
+    "settings/206Au/schottkysa/config.toml": {
+      "source": "206Au/SchottkySA_minimal/config.toml",
+      "source_sha256": "86d4857755cac4bddb144c10c8776d00fff365f8e12d4329f9dd937b4a084fa3",
+      "changes": "Portable input path only."
+    },
+    "settings/206Au/rionmass/calibrant_fit_table.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/calibrant_fit_table.csv",
+      "source_sha256": "e04e9d114ad748443dcfae2f92da611dd5f958849c6f5e9ee0647f0c43a92d50"
+    },
+    "settings/206Au/rionmass/electronic_corrections.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/electronic_corrections.csv",
+      "source_sha256": "583a1ee8f8465320e8b939b8914388ff6bdd4dee872951bef12785610222b2d7"
+    },
+    "settings/206Au/rionmass/electronic_input_covariance_MeV2.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/electronic_input_covariance_MeV2.csv",
+      "source_sha256": "2d416bed8a248e98b48b1e7967ee874ac1e987e33b2b3d82aaa6ea61ea7a8a84"
+    },
+    "settings/206Au/rionmass/electronic_mass_covariance_keV2.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/electronic_mass_covariance_keV2.csv",
+      "source_sha256": "c832c39c2afea100fb245f78df78502d787191ba642395f08012e4448b4c4ab2"
+    },
+    "settings/206Au/rionmass/electronic_mass_jacobian_keV_per_MeV.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/electronic_mass_jacobian_keV_per_MeV.csv",
+      "source_sha256": "db58d10f01fffb667085017f26d52eb61e056146144f8c55171339463e02c330"
+    },
+    "settings/206Au/rionmass/electronic_mass_polynomial_cross_covariance.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/electronic_mass_polynomial_cross_covariance.csv",
+      "source_sha256": "f446d6e69e2cc276f86456cad2a08d40aa8cbea111179cd2b721826e749804b0"
+    },
+    "settings/206Au/rionmass/electronic_polynomial_covariance.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/electronic_polynomial_covariance.csv",
+      "source_sha256": "3d4d32ffa2a1c4c45b4eda51750521341b99e64b28c812a1b9e0023ae2fd914e"
+    },
+    "settings/206Au/rionmass/electronic_primitives.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/electronic_primitives.csv",
+      "source_sha256": "9af9c585b02154879e1d3d1d2a8c271152eb5c5e9a2a014a3cab2c8319535f33"
+    },
+    "settings/206Au/rionmass/final_mass_results.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/final_mass_results.csv",
+      "source_sha256": "2e257fe79445c8082fba8f57aaec2e1aa39174f3f7f486c9e5f6be7be9f069f5"
+    },
+    "settings/206Au/rionmass/flow_of_information_coefficients.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/flow_of_information_coefficients.csv",
+      "source_sha256": "adfb9b6588c9926b8719b2e82dcb25d83e1e05a74ffd65cc2f03411b9a218249"
+    },
+    "settings/206Au/rionmass/leave_one_out_with_extra_sys.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/leave_one_out_with_extra_sys.csv",
+      "source_sha256": "d3ba7d655f0b639a963189edf7087f5c9da5c11a547bf925dfdbcebb1a8a69c9"
+    },
+    "settings/206Au/rionmass/leave_one_out_without_extra_sys.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/leave_one_out_without_extra_sys.csv",
+      "source_sha256": "8dbee1fcab8efa43eb61ebfe38e24d63ef1200f703d02470c9cc628435c49fa4"
+    },
+    "settings/206Au/rionmass/loo_electronic_covariance_keV2.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/loo_electronic_covariance_keV2.csv",
+      "source_sha256": "7c3efe3ff56cb13db62b4d60c905b2d826fbc7e23f48a83e3896156816e3e50d"
+    },
+    "settings/206Au/rionmass/loo_reference_results.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/loo_reference_results.csv",
+      "source_sha256": "2bffc98348cd3d02efd882a7589906604a0480edce257cd8481410932efbd7ef"
+    },
+    "settings/206Au/rionmass/loo_validation_summary.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/loo_validation_summary.csv",
+      "source_sha256": "4817acba1e9aac3c80ed76fc9c123b35168b3e83f8c5aedd1409d31725a4e2b7"
+    },
+    "settings/206Au/rionmass/mass_covariance_conditional_keV2.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/mass_covariance_conditional_keV2.csv",
+      "source_sha256": "d50e9eb955fb19ce274a03e83e7d9097d369b7cef0c825afd74d11f2eed6d42e"
+    },
+    "settings/206Au/rionmass/mass_covariance_keV2.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/mass_covariance_keV2.csv",
+      "source_sha256": "03180dd2e0e83a88c2ac3d39601278df4bbaf550a99f5ee884f2283e9cb2d30f"
+    },
+    "settings/206Au/rionmass/polynomial_correlation.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/polynomial_correlation.csv",
+      "source_sha256": "80355685d5cc12f1f0b84ad29e9fabbcf3af3f8b34667e6be84fd1a976f9416c"
+    },
+    "settings/206Au/rionmass/polynomial_covariance.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/polynomial_covariance.csv",
+      "source_sha256": "1419015b17edeaab834099f36ee1a4fc3b627ca6b823e8c1fe89904d3f529b1b"
+    },
+    "settings/206Au/rionmass/polynomial_order_comparison.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/polynomial_order_comparison.csv",
+      "source_sha256": "4a12f0c8e5bcec08548b907d8a4bebc0e7601a610a46ceb5925a6d30bc167471"
+    },
+    "settings/206Au/rionmass/polynomial_parameters.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/polynomial_parameters.csv",
+      "source_sha256": "892e7226344ae3e7d4fe260e12f2c0382b2e21b737af1f77bf35fa84c0d89049"
+    },
+    "settings/206Au/rionmass/prediction_influence_206Au78p.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/prediction_influence_206Au78p.csv",
+      "source_sha256": "b5ff58d7a7d2b9781d8b7154628b4f1baf4f409dbb3cce0b01426776e10f7988"
+    },
+    "settings/206Au/rionmass/reference_mass_inputs.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/reference_mass_inputs.csv",
+      "source_sha256": "e2638de6b1146b44ff9ec601f00caa57143d6f7b635c1d253e2a843cd3bb3c26"
+    },
+    "settings/206Au/rionmass/unknown_masses_polynomial.csv": {
+      "source": "206Au/2026-10-20_RionMASS_CONFIG/unknown_masses_polynomial.csv",
+      "source_sha256": "b0f8463b8b680f16a3bf3b718d89309496a50fd4ebc4c8e47d1d6ace7de4cf79"
+    },
+    "settings/206Au/rionmass_stage1/prediction_influence_206Au78p.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/prediction_influence_206Au78p.csv",
+      "source_sha256": "de14371dc373858e1eac5f79f91b5a4c7a749b239d419a1e888227c2cd7bdc27"
+    },
+    "settings/206Au/rionmass_stage1/electronic_primitives.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/electronic_primitives.csv",
+      "source_sha256": "9af9c585b02154879e1d3d1d2a8c271152eb5c5e9a2a014a3cab2c8319535f33"
+    },
+    "settings/206Au/rionmass_stage1/flow_of_information_coefficients.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/flow_of_information_coefficients.csv",
+      "source_sha256": "821e03cde2ce0d22e6fb342e7b2f0da5be65e6e13b330afe85d05249ed31a1cc"
+    },
+    "settings/206Au/rionmass_stage1/reference_mass_inputs.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/reference_mass_inputs.csv",
+      "source_sha256": "05b3f05f3a51e52bd2656586e5c6fabbd9d131ccdbf21294c0b09b95677ac070"
+    },
+    "settings/206Au/rionmass_stage1/electronic_mass_polynomial_cross_covariance.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/electronic_mass_polynomial_cross_covariance.csv",
+      "source_sha256": "bbc2b42ffec405dc7a6f7252a2b95ac471336071e21125b5c57459a1797e58a2"
+    },
+    "settings/206Au/rionmass_stage1/calibrant_fit_table.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/calibrant_fit_table.csv",
+      "source_sha256": "16106fadb1041e33dce8b3f273c268c21fdb7c98347ad50c572f66bfd0277379"
+    },
+    "settings/206Au/rionmass_stage1/prediction_influence_201Pt76p.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/prediction_influence_201Pt76p.csv",
+      "source_sha256": "585ee978e26f12159fcafd18e825c8b5a1ec1772228dcc21955ea698af309e0a"
+    },
+    "settings/206Au/rionmass_stage1/electronic_input_covariance_MeV2.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/electronic_input_covariance_MeV2.csv",
+      "source_sha256": "2d416bed8a248e98b48b1e7967ee874ac1e987e33b2b3d82aaa6ea61ea7a8a84"
+    },
+    "settings/206Au/rionmass_stage1/electronic_mass_jacobian_keV_per_MeV.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/electronic_mass_jacobian_keV_per_MeV.csv",
+      "source_sha256": "c6f67aefbc8c3fb377b726d87715db0ec956d6ac3172dfbb215f9c71d4316762"
+    },
+    "settings/206Au/rionmass_stage1/final_mass_results.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/final_mass_results.csv",
+      "source_sha256": "e2e4916ba28be90be33e3100ec04eb1191bb323253ec5de2ac42a64cf8c96b39"
+    },
+    "settings/206Au/rionmass_stage1/loo_electronic_covariance_keV2.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/loo_electronic_covariance_keV2.csv",
+      "source_sha256": "6a66245aa2ff0734cb0c854a247a34b53524e0f3b77c8afd4d5669dac724fb19"
+    },
+    "settings/206Au/rionmass_stage1/polynomial_correlation.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/polynomial_correlation.csv",
+      "source_sha256": "f19afcd5123dd26ad94bd831182f1dd99d2d961cf0be2bffca02ca8d8bfe3ba5"
+    },
+    "settings/206Au/rionmass_stage1/polynomial_covariance.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/polynomial_covariance.csv",
+      "source_sha256": "ce3db4e4e865a059ae1b81192258eeeb8295f473cad66e4317e1f05543f74120"
+    },
+    "settings/206Au/rionmass_stage1/polynomial_parameters.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/polynomial_parameters.csv",
+      "source_sha256": "255daceee2c6d8f0b009ceb0a3ce772a09d8f797f38bb306df5268041b0dafe1"
+    },
+    "settings/206Au/rionmass_stage1/electronic_corrections.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/electronic_corrections.csv",
+      "source_sha256": "583a1ee8f8465320e8b939b8914388ff6bdd4dee872951bef12785610222b2d7"
+    },
+    "settings/206Au/rionmass_stage1/loo_reference_results.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/loo_reference_results.csv",
+      "source_sha256": "7518dce9f01ebede99c9c8c76c1a4084c161c0032534dab5fab8a100ee5decd0"
+    },
+    "settings/206Au/rionmass_stage1/loo_validation_summary.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/loo_validation_summary.csv",
+      "source_sha256": "b8e5b0d8c3ffecf2a64c57e475f0351c3eeecd80b4502e3512bc3801bb684df7"
+    },
+    "settings/206Au/rionmass_stage1/leave_one_out_with_extra_sys.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/leave_one_out_with_extra_sys.csv",
+      "source_sha256": "d64db3dd9f4221eb807257cc03856f5c7d6cecd22d8436de9617767ad3060cc1"
+    },
+    "settings/206Au/rionmass_stage1/mass_covariance_keV2.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/mass_covariance_keV2.csv",
+      "source_sha256": "f6a0520d63625c6de974de3b72957bfefcff38ee2c2287c754f872ca7018d5c1"
+    },
+    "settings/206Au/rionmass_stage1/mass_covariance_conditional_keV2.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/mass_covariance_conditional_keV2.csv",
+      "source_sha256": "6ebe995ddfde9a1878173e5f6c07b9988034f3921798a1e42928f8892ab778bc"
+    },
+    "settings/206Au/rionmass_stage1/unknown_masses_polynomial.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/unknown_masses_polynomial.csv",
+      "source_sha256": "e89532730deb53f050bce99123218490b50296cc71f7ec43d3cf78eb79349fc1"
+    },
+    "settings/206Au/rionmass_stage1/polynomial_order_comparison.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/polynomial_order_comparison.csv",
+      "source_sha256": "3cc46a4fc8d42e33fd4d82064528774c5d0650e8022e0baaa6c0213d2a3a1ed7"
+    },
+    "settings/206Au/rionmass_stage1/electronic_polynomial_covariance.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/electronic_polynomial_covariance.csv",
+      "source_sha256": "fa2f06d07381bfe1fee5137b8ece403903afba38800063a5f2298aa79651ec2c"
+    },
+    "settings/206Au/rionmass_stage1/leave_one_out_without_extra_sys.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/leave_one_out_without_extra_sys.csv",
+      "source_sha256": "323cf601a851863c8f956d28eba1534d50d6a789e3291df14ca78d8595cfc75c"
+    },
+    "settings/206Au/rionmass_stage1/electronic_mass_covariance_keV2.csv": {
+      "source": "206Au/RionMASS_01_201Pt_determination/electronic_mass_covariance_keV2.csv",
+      "source_sha256": "9eac2c805e3a158fd1b69cec4e21f23e9a2bd728aef891074a83b5e54af49e0f"
+    },
+    "settings/206Au/rionmass_stage1/config.json": {
+      "source": "206Au/RionMASS_01_201Pt_determination/config.json",
+      "source_sha256": "ffc6a42b4ad5146bb7032e41751068ca822a0a4ccb44b5d0d79226af5ed2f2ad"
+    },
+    "plotting/src/n126_masses/plotting.py": {
+      "source": "Figures/src/n126_masses/plotting.py",
+      "source_sha256": "62cf213bc37c3aea118aa3874efdb2b07426389f511153523e50e2e2ace2945d"
+    },
+    "plotting/src/n126_masses/mass_tables.py": {
+      "source": "Figures/src/n126_masses/mass_tables.py",
+      "source_sha256": "a8f0689d4fe3601bfa0f199d7b2eb55158015d590150b9a2ea0ff16802082380"
+    },
+    "plotting/src/n126_masses/setting_inputs.py": {
+      "source": "Figures/src/n126_masses/setting_inputs.py",
+      "source_sha256": "ec3108fc215218af95b9116de5d1ff3903077aa9c36d52672358fe0ea9846ad4"
+    },
+    "plotting/src/n126_masses/__init__.py": {
+      "source": "Figures/src/n126_masses/__init__.py",
+      "source_sha256": "98d9b427bd8013c494580218416d43d38f5fd7931be4b9add407617fe8d761dc"
+    },
+    "plotting/src/n126_masses/mass_figures.py": {
+      "source": "Figures/src/n126_masses/mass_figures.py",
+      "source_sha256": "d0e1d61fd280c4e26fdfd47adf27ffd9a9db0a2759e8ca11d2bc87466a411ced"
+    },
+    "plotting/src/n126_masses/spectra.py": {
+      "source": "Figures/src/n126_masses/spectra.py",
+      "source_sha256": "6e00e15fc7791f23bb11f1f87279950d3e4b1653109fbfb2622fd1296171bfab"
+    },
+    "plotting/scripts/verify_figures.py": {
+      "source": "Figures/scripts/verify_figures.py",
+      "source_sha256": "41c63c390b8a39fe4256ddc66ef28aa9a05fb6d0b240096f94d3e196ab082edc"
+    },
+    "plotting/scripts/build_mass_figures.py": {
+      "source": "Figures/scripts/build_mass_figures.py",
+      "source_sha256": "a351979b599b027b7f2638793ef08c309185d2f2704fcce0b4c2e94a814d5bc8"
+    },
+    "plotting/scripts/prepare_inputs.py": {
+      "source": "Figures/scripts/prepare_inputs.py",
+      "source_sha256": "eca039af0a8e6c04cdd61ab0f54045d827a76a3c8ff51763b698688e98cdcd92"
+    },
+    "plotting/build_figures.py": {
+      "source": "Figures/build_figures.py",
+      "source_sha256": "f3e7dff0a6bd90a5ef45115be53fd3b8f5849946d3c1b9f69ed66022f0999250"
+    },
+    "plotting/config/spectra.json": {
+      "source": "Figures/config/spectra.json",
+      "source_sha256": "92801f8d6a8d73e794b8b7ab904ff85c701f6f883bbd681dda366a4e4a8ae430"
+    },
+    "plotting/config/figures.json": {
+      "source": "Figures/config/figures.json",
+      "source_sha256": "a5943d338b154e3f49fa64fc05823490c5a48d4cf0a2069a5306f824c9fd60ea"
+    },
+    "plotting/inputs/auxiliary_masses.csv": {
+      "source": "Figures/inputs/auxiliary_masses.csv",
+      "source_sha256": "fd199dec9d3da21af45956d43bf0f38a224de5c2213079fd6cbd6c337cf1cd79"
+    },
+    "plotting/inputs/ame2020_selected_records.csv": {
+      "source": "Figures/inputs/ame2020_selected_records.csv",
+      "source_sha256": "5cf3ad56bb6bf72d150880ce0914de2ea6670c4eafadd6f191e7318281c81f65"
+    },
+    "plotting/inputs/measured_masses.csv": {
+      "source": "Figures/inputs/measured_masses.csv",
+      "source_sha256": "6c76d200eb2113465dc418cbce49ecbc6274a52ff89efc732b7af9cfc4610441"
+    },
+    "plotting/inputs/known_covariance_blocks.json": {
+      "source": "Figures/inputs/known_covariance_blocks.json",
+      "source_sha256": "4567602ee9e972505c25a6233ee657ad88d5ed43166e436f9f131b36a51eff60"
+    },
+    "plotting/inputs/extrapolations/2026-10-12.csv": {
+      "source": "Figures/inputs/extrapolations/2026-10-12.csv",
+      "source_sha256": "e6eee5f6dc731d16249d19e024d8504133f52dde4d31d9e4faf181d0d24f8eae"
+    },
+    "plotting/inputs/spectra/205Au77_fit.json": {
+      "source": "Figures/inputs/spectra/205Au77_fit.json",
+      "source_sha256": "b75188342d075cdd9044e7760ed607e6baa4bf6e2b59235bcf118ee711fdd239"
+    },
+    "plotting/inputs/spectra/206Au.npz": {
+      "source": "Figures/inputs/spectra/206Au.npz",
+      "source_sha256": "0bdfc4e76e7c136e2a5e8586a54d3c0cb277bc8bc20f911a7b7f5e6bec20bf06"
+    },
+    "plotting/inputs/spectra/204AuPt_labels.csv": {
+      "source": "Figures/inputs/spectra/204AuPt_labels.csv",
+      "source_sha256": "5e3ada1c4838895ad827fe5ed87e6ce9e37b10f0ab46cbeb87c9680f9f954153"
+    },
+    "plotting/inputs/spectra/203Pt_labels.csv": {
+      "source": "Figures/inputs/spectra/203Pt_labels.csv",
+      "source_sha256": "68c8a2e63ee81c2f2813e41e4a0bdf7480be92da5532b3d5994586c209dccbe9"
+    },
+    "plotting/inputs/spectra/205Au77.npz": {
+      "source": "Figures/inputs/spectra/205Au77.npz",
+      "source_sha256": "4d8d1cf2b63a8858b78c44d19748ad13574bb743f5d33614b093d5e88c20adb4"
+    },
+    "plotting/inputs/spectra/203Pt.npz": {
+      "source": "Figures/inputs/spectra/203Pt.npz",
+      "source_sha256": "e9f847b3a19553c84a32928d4ae2fdfebc375ebeeefbdf6ef330700adfcbd959"
+    },
+    "plotting/inputs/spectra/204AuPt.npz": {
+      "source": "Figures/inputs/spectra/204AuPt.npz",
+      "source_sha256": "f146bf3a61b75584983bf76c506980691b353a3881cf530f970fe37fb2926f13"
+    },
+    "plotting/inputs/spectra/205Au77_labels.csv": {
+      "source": "Figures/inputs/spectra/205Au77_labels.csv",
+      "source_sha256": "40e4cda46c627c04e6163c5614f1917f0ab28c4cea5ec1cb910aa71685168be8"
+    },
+    "plotting/inputs/spectra/205Au77_display_provenance.json": {
+      "source": "Figures/inputs/spectra/205Au77_display_provenance.json",
+      "source_sha256": "ab27de7b2c5bbb17b649dbc1d9671e4027bfa8b80cf38bae9a610f05779c50a9"
+    },
+    "plotting/inputs/spectra/figure2e_display_parameters.json": {
+      "source": "Figures/inputs/spectra/figure2e_display_parameters.json",
+      "source_sha256": "f7258555b3bfe1be4ae7a01e2e263e6a4cdac71354ffedd58372fcb82e62aa3c"
+    },
+    "plotting/inputs/spectra/206Au_labels.csv": {
+      "source": "Figures/inputs/spectra/206Au_labels.csv",
+      "source_sha256": "319f3f7fa4892e294c3e81c61108ad79454586001eb2986297af335d3aece8a3"
+    },
+    "plotting/inputs/spectra/205Au77_fit.npz": {
+      "source": "Figures/inputs/spectra/205Au77_fit.npz",
+      "source_sha256": "727f500d65db28c0aa04ac4e7a89e28ee0debc33d023ed43a16c050c57dc8d2b"
+    },
+    "plotting/inputs/reference_tables/figure3_table12_shellmodel_delta2n.csv": {
+      "source": "Figures/build/data/reference/figure3_table12_shellmodel_delta2n.csv",
+      "source_sha256": "6596b757f9aef286daa1cc55d7feecc7ee43d963464b8ff6b6150a49b457f8c7"
+    },
+    "plotting/inputs/reference_tables/figure1_nuclide_chart_status.csv": {
+      "source": "Figures/build/data/reference/figure1_nuclide_chart_status.csv",
+      "source_sha256": "d4679631de983f5de503c5696c19f7ab891c2420688438f4028defabe8e9343e"
+    },
+    "plotting/inputs/reference_tables/figure3_table13_shellmodel_delta1n.csv": {
+      "source": "Figures/build/data/reference/figure3_table13_shellmodel_delta1n.csv",
+      "source_sha256": "cc217c8046e1d5815defd0a19552a2d3438535f7067174699f02baab7ea3166d"
+    },
+    "plotting/inputs/reference_tables/figure1_table8_mass_excess.csv": {
+      "source": "Figures/build/data/reference/figure1_table8_mass_excess.csv",
+      "source_sha256": "f14bacc54f9bc81512748cfed4c607af9a3e834f4ded5d67da4d5074b3d79319"
+    },
+    "plotting/inputs/reference_tables/figure3_delta2n_panel_a.csv": {
+      "source": "Figures/build/data/reference/figure3_delta2n_panel_a.csv",
+      "source_sha256": "6e9363a690696952b747a9253c86222b1ab64e820f120901a8df7a981748fd8d"
+    },
+    "plotting/inputs/reference_tables/table1_table2_masses.csv": {
+      "source": "Figures/build/data/reference/table1_table2_masses.csv",
+      "source_sha256": "b804647f3d20afcd753ec963d36c2d1fcbf0137cda976396d1c93a6bd9fe8b30"
+    },
+    "plotting/inputs/reference_tables/figure3_delta1n_panels_bc.csv": {
+      "source": "Figures/build/data/reference/figure3_delta1n_panels_bc.csv",
+      "source_sha256": "b57368bc4d4129f5212e61e3dccae0d2c9ebe4dae5cac30e318f1b4da8847f19"
+    },
+    "plotting/inputs/reference_tables/figure4_delta_vpn.csv": {
+      "source": "Figures/build/data/reference/figure4_delta_vpn.csv",
+      "source_sha256": "061617b9aba093b59c180eea24e979be7e501bdfeebe35bd8eac5bfc39a5659c"
+    },
+    "data/flow_of_information.csv": {
+      "source": "Supplementary/source_data/flow_of_information.csv",
+      "source_sha256": "79a12363914ed40a59c79b7d95cb2df3a1a1dd3d902a9ed64484a8619b808398"
+    },
+    "data/reported_masses.csv": {
+      "source": "Supplementary/source_data/reported_masses.csv",
+      "source_sha256": "4f6050c523a586d143fa8deeb8a0337bb809bb00c5632d31f6643e4b394a8aca"
+    },
+    "data/reference_redeterminations.csv": {
+      "source": "Supplementary/source_data/reference_redeterminations.csv",
+      "source_sha256": "8a14ca288a3f80cd387a0af277ddccedf1ac7033b19613d29deeadac04e15e13"
+    },
+    "data/verified_ame_records.csv": {
+      "source": "Supplementary/source_data/verified_ame_records.csv",
+      "source_sha256": "0658a15aedcacfe23f8a057fa11f55dc214addb2c092b8eb3f8a864f11102bdd"
+    },
+    "data/input_frequencies.csv": {
+      "source": "Supplementary/source_data/input_frequencies.csv",
+      "source_sha256": "97d1d8a3bba3e61bf44d60c743551650ef77d60473c738e5daa734d0a09f767c"
+    },
+    "data/excitation_205Au_summary.json": {
+      "source": "Supplementary/source_data/excitation_205Au_summary.json",
+      "source_sha256": "f1b2140149dec3a8694ae5e301c829b83344c26e946ecc500aa2779100c492a8"
+    },
+    "software_versions.json": {
+      "source": "software_versions.json",
+      "source_sha256": "ffbc7d66d37f5478481327676818981e5b62214d46903f689542e5fa65f38e59"
+    },
+    "LICENSE": {
+      "source": "existing repository/LICENSE",
+      "source_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    }
+  }
+}

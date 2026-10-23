@@ -1,0 +1,17 @@
+# Supplementary Table 13 of arXiv:2607.10894 ("Shell-model one-neutron
+# shell gap used in Fig. 3(b,c)"). Delta_1n calculated from the Yuan22
+# shell-model binding energies (MeV): Delta_1n(Z,N) = 2*BE(N) - BE(N-1) -
+# BE(N+1). Cross-verified against both the PDF text layer and the
+# production plotting workbook's SM_Yuan22_binding_energies sheet (exact
+# match, all rows, including the two edge points -- Pt N=128, Au N=120 --
+# absent from the Yuan22 delta_1n sheets and recomputed here from BE).
+Z,element,N,nuclide,delta1n_MeV
+78,Pt,122,200Pt,2.042
+78,Pt,124,202Pt,1.698
+78,Pt,126,204Pt,2.915
+78,Pt,128,206Pt,1.409
+79,Au,120,199Au,1.567
+79,Au,122,201Au,1.466
+79,Au,124,203Au,1.344
+79,Au,126,205Au,2.853
+79,Au,128,207Au,1.208

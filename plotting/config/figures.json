@@ -1,0 +1,4 @@
+{
+  "extrapolations": "inputs/extrapolations/2026-10-12.csv",
+  "extrapolation_note": "Adopted local AME readjustment for this study. Alternative tables can be supplied with --extrapolations; measured masses cannot be overwritten."
+}

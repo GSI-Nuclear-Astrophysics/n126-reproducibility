@@ -1,0 +1,2 @@
+species_id,Z,N,A,nuclide,ME_keV,sigma_keV,role,source
+201Ir76+,77,124,201,201Ir,-20072.510623444876,21.304817126731205,auxiliary,Experimental 201Ir input adopted in the local AME readjustment; detailed measurement to be published separately

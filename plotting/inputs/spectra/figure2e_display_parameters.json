@@ -1,0 +1,16 @@
+{
+  "source_overlay_sha256": "727f500d65db28c0aa04ac4e7a89e28ee0debc33d023ed43a16c050c57dc8d2b",
+  "areas": [
+    0.24056881807909514,
+    0.19887572323243433,
+    0.014309430640808325
+  ],
+  "scales": [
+    1.0101969530624995,
+    1.0101969530624995,
+    1.0101969530624995
+  ],
+  "background": 0.0,
+  "saved_components_reproduced_exactly": true,
+  "note": "Saved fit parameters used only to display the template profile down to its original zero-support boundary; the mass analysis and fitted parameters are unchanged."
+}

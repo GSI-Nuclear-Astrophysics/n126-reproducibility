@@ -1,0 +1,143 @@
+{
+  "date": "2026-10-23",
+  "spectral_replays": {
+    "203Pt": {
+      "setting": "203Pt",
+      "passed": true,
+      "numerical_checks": 589,
+      "failed_checks": [],
+      "replay_mismatches": {},
+      "input_warnings": {},
+      "frequency_rows": 5,
+      "fits": 3,
+      "versions": {
+        "SchottkySA": "1.1.0",
+        "numpy": "2.2.6",
+        "scipy": "1.15.3"
+      },
+      "input_sha256": "a4af71fe5bed727931b24f25876a414c47be832f59481b35e72f95e98eae8cb7",
+      "config_sha256": "39a28e78892f4687537a2b8cc929c3114c713e337074c537e0ecbf65823e4fa3"
+    },
+    "204AuPt": {
+      "setting": "204AuPt",
+      "passed": true,
+      "numerical_checks": 406,
+      "failed_checks": [],
+      "replay_mismatches": {},
+      "input_warnings": {},
+      "frequency_rows": 7,
+      "fits": 5,
+      "versions": {
+        "SchottkySA": "1.1.0",
+        "numpy": "2.2.6",
+        "scipy": "1.15.3"
+      },
+      "input_sha256": "41662a55591ea12cf3eda09f51f7ea0a23760a0b2f3538ceb916c7b7b0e36218",
+      "config_sha256": "b86cf312ebc2eb37be6bbdd73b9df8e02c2650ef5471b7512c5cca442f3b8d14"
+    },
+    "205Au77": {
+      "setting": "205Au77",
+      "passed": true,
+      "numerical_checks": 521,
+      "failed_checks": [],
+      "replay_mismatches": {},
+      "input_warnings": {},
+      "frequency_rows": 7,
+      "fits": 6,
+      "versions": {
+        "SchottkySA": "1.1.0",
+        "numpy": "2.2.6",
+        "scipy": "1.15.3"
+      },
+      "input_sha256": "07c956002b170de983ecdec011d5df797466bee0ce6d83799ef44f9c14eb2551",
+      "config_sha256": "ce1826e5de18ff2c7fdcab3b78f4212f2083e414bd3326fa624e7e3b7df33c5c"
+    },
+    "206Au": {
+      "setting": "206Au",
+      "passed": true,
+      "numerical_checks": 492,
+      "failed_checks": [],
+      "replay_mismatches": {},
+      "input_warnings": {},
+      "frequency_rows": 5,
+      "fits": 4,
+      "versions": {
+        "SchottkySA": "1.1.0",
+        "numpy": "2.2.6",
+        "scipy": "1.15.3"
+      },
+      "input_sha256": "12346886d799dcafad30d91a5792a673fac95eba018cd23bd0f885b5cd423312",
+      "config_sha256": "e8d5916859ff6d97152816d852b0532ed4dda3b767c0da9a75f9face4bc20c5b"
+    }
+  },
+  "mass_replay": {
+    "passed": true,
+    "frequencies_regenerated": true,
+    "calibrations": {
+      "203Pt": {
+        "passed": true,
+        "table_values_checked": 898,
+        "extra_scatter_keV": 16.48219281792953,
+        "retained_anchors": [],
+        "measured_states": [
+          "203Pt77+"
+        ]
+      },
+      "204AuPt": {
+        "passed": true,
+        "table_values_checked": 1186,
+        "extra_scatter_keV": 0.0,
+        "retained_anchors": [
+          "204Hg77+"
+        ],
+        "measured_states": [
+          "204Au77+",
+          "204Pt77+"
+        ]
+      },
+      "205Au77": {
+        "passed": true,
+        "table_values_checked": 1214,
+        "extra_scatter_keV": 2.9335025317341152,
+        "retained_anchors": [
+          "205Hg77+"
+        ],
+        "measured_states": [
+          "205mAu77+",
+          "205Au77+"
+        ]
+      },
+      "201Pt_direct": {
+        "passed": true,
+        "table_values_checked": 851,
+        "extra_scatter_keV": 0.0,
+        "retained_anchors": [],
+        "measured_states": [
+          "201Pt76+",
+          "206Au78+"
+        ]
+      },
+      "206Au": {
+        "passed": true,
+        "table_values_checked": 942,
+        "extra_scatter_keV": 0.0,
+        "retained_anchors": [],
+        "measured_states": [
+          "206Au78+"
+        ]
+      }
+    },
+    "206Au_stages_agree": true
+  },
+  "derived_observables": {
+    "passed": true,
+    "mass_primitives": 103,
+    "observables": 81,
+    "independent_shell_gap_checks": 55,
+    "independent_proton_neutron_checks": 17,
+    "ground_state_mass_budgets_checked": 5,
+    "gold_Delta1n_keV": 3048.32425683526,
+    "gold_Delta1n_sigma_keV": 29.990687689165924
+  },
+  "portable_replay_verified": true
+}

@@ -1,0 +1,3 @@
+p_terms,degree,n_loo,loo_anchor_species,loo_anchor_policy,mean_residual_keV,rms_residual_keV,median_abs_residual_keV,pull_mean,pull_rms,electronic_uncertainty_complete
+2,1,4,,retain_in_training,0.00970371676878301,6.983232100185392,4.930842058779916,6.331321942601442e-05,0.332495012965295,True
+3,2,4,,retain_in_training,-0.07565772337336796,15.536356978288008,14.682820447871947,-4.253463235238952e-05,0.46626798949917597,True

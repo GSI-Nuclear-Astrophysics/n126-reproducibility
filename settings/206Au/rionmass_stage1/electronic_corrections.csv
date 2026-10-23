@@ -1,0 +1,7 @@
+Z,q,I_q_MeV,sigma_MeV,uncertainty_known,source
+77,76,0.3968864,0.0010000009799995197,True,nist total binding energies; unspecified covariance is unknown; primitive errors assumed independent
+78,76,0.3212851,0.0010000000799999967,True,nist total binding energies; unspecified covariance is unknown; primitive errors assumed independent
+79,76,0.3094614,0.0011000000727272702,True,nist total binding energies; unspecified covariance is unknown; primitive errors assumed independent
+79,78,0.42384538,0.001100000018181818,True,nist total binding energies; unspecified covariance is unknown; primitive errors assumed independent
+80,78,0.34387710000000005,0.0012000000666666647,True,nist total binding energies; unspecified covariance is unknown; primitive errors assumed independent
+81,78,0.3312906,0.0014000000892857114,True,nist total binding energies; unspecified covariance is unknown; primitive errors assumed independent

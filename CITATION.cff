@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the associated study and the SchottkySA and RionMASS software
+  releases when using these reproducibility materials.
+title: >-
+  Reproducibility materials for precision masses of neutron-rich platinum
+  and gold nuclei near N=126
+abstract: >-
+  Processed Schottky spectra, frozen calibration inputs, analysis configurations,
+  numerical source data, covariance matrices and scripts for reproducing the
+  reported masses, finite-difference observables and data figures.
+type: dataset
+license:
+  - GPL-3.0-only
+  - CC-BY-4.0
+authors:
+  - family-names: Freire-Fernández
+    given-names: David
+    orcid: https://orcid.org/0000-0002-5898-9291
+keywords:
+  - nuclear masses
+  - Schottky mass spectrometry
+  - isochronous mass spectrometry
+  - N=126
+  - reproducibility

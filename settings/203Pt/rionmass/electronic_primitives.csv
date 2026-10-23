@@ -1,0 +1,11 @@
+primitive,energy_MeV,sigma_MeV,uncertainty_known,source
+"B(Z=78,n=1)",0.09065983999999999,1.7000000000000001e-07,True,nist total binding energies; unspecified covariance is unknown; primitive errors assumed independent
+"B(Z=78,n=78)",0.5009,0.001,True,nist total binding energies; unspecified covariance is unknown; primitive errors assumed independent
+"B(Z=79,n=1)",0.09325462,2.0000000000000002e-07,True,nist total binding energies; unspecified covariance is unknown; primitive errors assumed independent
+"B(Z=79,n=2)",0.1847704,4.0000000000000003e-07,True,nist total binding energies; unspecified covariance is unknown; primitive errors assumed independent
+"B(Z=79,n=79)",0.5171,0.0011,True,nist total binding energies; unspecified covariance is unknown; primitive errors assumed independent
+"B(Z=80,n=2)",0.1900229,4.0000000000000003e-07,True,nist total binding energies; unspecified covariance is unknown; primitive errors assumed independent
+"B(Z=80,n=3)",0.213567,5e-07,True,nist total binding energies; unspecified covariance is unknown; primitive errors assumed independent
+"B(Z=80,n=80)",0.5339,0.0012,True,nist total binding energies; unspecified covariance is unknown; primitive errors assumed independent
+"B(Z=81,n=3)",0.21960939999999998,5e-07,True,nist total binding energies; unspecified covariance is unknown; primitive errors assumed independent
+"B(Z=81,n=81)",0.5509,0.0014,True,nist total binding energies; unspecified covariance is unknown; primitive errors assumed independent

@@ -1,0 +1,13 @@
+*.csv -text whitespace=cr-at-eol
+*.npz binary
+*.ods binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.tif binary
+*.py text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.md text eol=lf
+*.cff text eol=lf
+*.svg -text -whitespace

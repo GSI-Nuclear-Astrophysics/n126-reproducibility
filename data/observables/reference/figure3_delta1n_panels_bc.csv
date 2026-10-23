@@ -1,0 +1,18 @@
+variant,filter,Z,Element,N,nuclide,value_MeV,unc_MeV,uses_new_exp,uses_ame2020_extrapolated,uses_ame2026_extrapolated,star_style,plot_source,evaluated_N,uses_updated_extrapolated
+AME2020,Delta1n,79,Au,120,199Au,1.366617,0.02674443390688986,0,0,0,,AME2020,120,0
+AME2020,Delta1n,79,Au,122,201Au,1.208334,0.03602089052202902,0,0,0,,AME2020,122,0
+AME2020,Delta1n,79,Au,124,203Au,1.543906,0.20144553587756667,0,1,0,,AME2020 with extrapolation,124,0
+updated + AME2020,Delta1n,79,Au,124,203Au,1.294929047922637,0.024231530073476646,1,0,0,closed_star_only_experimental,This work,124,0
+AME2020,Delta1n,79,Au,126,205Au,2.56,0.5385164807134504,0,1,0,,AME2020 with extrapolation,126,0
+updated + AME2020,Delta1n,79,Au,126,205Au,3.0483242568352598,0.029990687689165924,1,0,0,closed_star_only_experimental,This work,126,0
+AME2020,Delta1n,79,Au,128,207Au,1.18,0.7348469228349533,0,1,0,,AME2020 with extrapolation,128,0
+updated + extrapolations,Delta1n,79,Au,128,207Au,1.836895929528613,0.6708679978893648,1,1,1,open_star_uses_extrapolated_companion,This work,128,1
+AME2020,Delta1n,79,Au,130,209Au,1.23,0.9433981132056604,0,1,0,,AME2020 with extrapolation,130,0
+AME2020,Delta1n,78,Pt,120,198Pt,1.999561,0.004752744154696316,0,0,0,,AME2020,120,0
+AME2020,Delta1n,78,Pt,122,200Pt,2.068951,0.06428545939790739,0,0,0,,AME2020,122,0
+AME2020,Delta1n,78,Pt,124,202Pt,2.1335509999999998,0.21222723814110195,0,1,0,,AME2020 with extrapolation,124,0
+updated + AME2020,Delta1n,78,Pt,124,202Pt,1.79160790762981,0.07349193938301937,1,0,0,closed_star_only_experimental,This work,124,0
+AME2020,Delta1n,78,Pt,126,204Pt,2.91,0.5385164807134504,0,1,0,,AME2020 with extrapolation,126,0
+updated + extrapolations,Delta1n,78,Pt,126,204Pt,3.20755094584615,0.3011967523347531,1,0,1,open_star_uses_extrapolated_companion,This work,126,1
+AME2020,Delta1n,78,Pt,128,206Pt,1.52,0.7810249675906655,0,1,0,,AME2020 with extrapolation,128,0
+updated + extrapolations,Delta1n,78,Pt,128,206Pt,2.04,0.7810249675906655,0,1,1,open_star_uses_extrapolated_companion,Updated extrapolation,128,1

@@ -1,0 +1,13 @@
+{
+  "source_overlay_sha256": "727f500d65db28c0aa04ac4e7a89e28ee0debc33d023ed43a16c050c57dc8d2b",
+  "fit_label": "205Au77+ triplet",
+  "component_count": 3,
+  "template_region_hz": [
+    412519343.88120794,
+    412521236.8062584
+  ],
+  "raw_cog_hz": 412520623.2184312,
+  "raw_area": 1.3992138272540677,
+  "fit_centroids_match_ods": true,
+  "note": "Third fitted component retained in the decomposition without assigning an ion label."
+}

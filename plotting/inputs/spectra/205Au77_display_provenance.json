@@ -1,0 +1,27 @@
+{
+  "source_name": "spectrumNTCAP-204pt(1).npz",
+  "source_sha256": "8c19e157a16daab2ccaeeda0d4ab3171506900a8ead97c9e348c11e19cb7d359",
+  "crop_sha256": "4d8d1cf2b63a8858b78c44d19748ad13574bb743f5d33614b093d5e88c20adb4",
+  "segments_mhz": [
+    [
+      412.167286926053,
+      412.1767856358942
+    ],
+    [
+      412.5140100906384,
+      412.5242
+    ],
+    [
+      412.8737416737824,
+      412.87962332655593
+    ]
+  ],
+  "sample_count": 639,
+  "samples_unchanged": true,
+  "description": "Single shared display cut for Figure 2c and the standalone 205Au77 spectrum; the complete neighbouring 205Tl77+ peak is shown without a label. Existing seven ODS labels are retained.",
+  "crop_file": "inputs/spectra/205Au77.npz",
+  "shared_outputs": [
+    "spectrum_205Au77",
+    "figure2_data_panels:c"
+  ]
+}

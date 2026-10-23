@@ -1,0 +1,98 @@
+{
+  "settings": {
+    "205Au77": {
+      "ods_sha256": "6ea30624f51a4fcc9c1f50a14d906679a864e40003b6b894d8d9e4bc39581571",
+      "label_count": 7,
+      "harmonics": [
+        214
+      ],
+      "segments_mhz": [
+        [
+          412.167286926053,
+          412.1767856358942
+        ],
+        [
+          412.5140100906384,
+          412.5242
+        ],
+        [
+          412.8737416737824,
+          412.87962332655593
+        ]
+      ],
+      "sample_count": 639,
+      "cut_sha256": "4d8d1cf2b63a8858b78c44d19748ad13574bb743f5d33614b093d5e88c20adb4",
+      "labels_exactly_match_first_ods_sheet": true,
+      "selected_samples_unchanged": "Checked at the recorded export",
+      "mass_results_sha256": "df811a80f057dfb984acff58db17d87a369de3125dad651d18b9b02233a65957"
+    },
+    "203Pt": {
+      "ods_sha256": "f800e6c4aac8545bba6f0e88d33ca9fbc1a79ec57852f4e75cab5d8049f83f4c",
+      "label_count": 5,
+      "harmonics": [
+        213,
+        214
+      ],
+      "segments_mhz": [
+        [
+          412.6547201693952,
+          412.66485227019217
+        ],
+        [
+          414.21963460707195,
+          414.22507822205364
+        ]
+      ],
+      "sample_count": 389,
+      "cut_sha256": "e9f847b3a19553c84a32928d4ae2fdfebc375ebeeefbdf6ef330700adfcbd959",
+      "labels_exactly_match_first_ods_sheet": true,
+      "selected_samples_unchanged": "Checked at the recorded export",
+      "mass_results_sha256": "0eebcc494491e5f99de447c35a1547e3854f4b5f4c6535ad04c3bcf3533dc22b"
+    },
+    "204AuPt": {
+      "ods_sha256": "cbdc0465d179998f4345623a4a657aa194330536829e24fcaf48b66a3a6fc790",
+      "label_count": 7,
+      "harmonics": [
+        214
+      ],
+      "segments_mhz": [
+        [
+          413.1894320741461,
+          413.2000075031091
+        ],
+        [
+          413.55063592330686,
+          413.5620333817923
+        ]
+      ],
+      "sample_count": 550,
+      "cut_sha256": "f146bf3a61b75584983bf76c506980691b353a3881cf530f970fe37fb2926f13",
+      "labels_exactly_match_first_ods_sheet": true,
+      "selected_samples_unchanged": "Checked at the recorded export",
+      "mass_results_sha256": "542cff52cfa68216323bbfadc6183c19a051023a3fd901d50a0bd39f16b3e9b0"
+    },
+    "206Au": {
+      "ods_sha256": "7a4f93ecb22963219486446498ebfd58ba3d08f3ff2fd84c62ebe907c732e2c3",
+      "label_count": 5,
+      "harmonics": [
+        214
+      ],
+      "segments_mhz": [
+        [
+          413.92641776014483,
+          413.93334911923984
+        ],
+        [
+          414.2123827266865,
+          414.22507822205364
+        ]
+      ],
+      "sample_count": 490,
+      "cut_sha256": "0bdfc4e76e7c136e2a5e8586a54d3c0cb277bc8bc20f911a7b7f5e6bec20bf06",
+      "labels_exactly_match_first_ods_sheet": true,
+      "selected_samples_unchanged": "Checked at the recorded export",
+      "mass_results_sha256": "b0f8463b8b680f16a3bf3b718d89309496a50fd4ebc4c8e47d1d6ace7de4cf79"
+    }
+  },
+  "processed_source": null
+}

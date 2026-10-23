@@ -1,0 +1,2 @@
+N,n_excluded,loo_anchor_species,loo_anchor_policy,p,dof,center_residuals,chi2_raw,red_chi2_raw,normalized_chi_raw,extra_sys_keV,chi2_with_sys,red_chi2_with_sys,normalized_chi_with_sys,weighted_mean_residual_keV,weighted_mean_error_keV,electronic_uncertainty_complete
+4,1,"('204Hg77+',)",retain_in_training,2,2,False,1.238212461649811,0.6191062308249055,0.78683303872226,0.0,1.238212461649811,0.6191062308249055,0.78683303872226,-0.027623456851969826,4.855406971604115,True

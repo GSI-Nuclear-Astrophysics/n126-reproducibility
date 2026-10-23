@@ -1,0 +1,33 @@
+{
+  "tested_python": "3.10.4",
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "pandas": "2.3.3",
+    "matplotlib": "3.8.4",
+    "ezodf": "0.3.2",
+    "lxml": "6.0.2",
+    "fortranformat": "2.0.3",
+    "requests": "2.32.5",
+    "beautifulsoup4": "4.14.3",
+    "tomli": "2.4.0",
+    "tomli-w": "1.2.0",
+    "Pillow": "12.1.0"
+  },
+  "RionMASS": {
+    "version": "1.0.1",
+    "doi": "10.5281/zenodo.23506012",
+    "wheel_sha256": "b364494a44c9eddeb29d80a63899d17356a4eaf8ec383bd0a1cdc5dd139144ab",
+    "source_commit": "fe4ea1fd2a7feaf9c7077499e8b7efe239d5dae9"
+  },
+  "SchottkySA": {
+    "version": "1.1.0",
+    "doi": "10.5281/zenodo.23370845",
+    "wheel_sha256": "bb59130413b79d0f50016b83307ffec950910ee22c49d7feba51fe734e26e14b"
+  },
+  "constants_in_replayed_RionMASS": {
+    "atomic_mass_energy_MeV": 931.49410372,
+    "electron_mass_energy_MeV": 0.51099895069
+  },
+  "provenance_note": "Application releases are preserved by their public version DOI and wheel hash. Full source repositories and build caches are not duplicated here."
+}

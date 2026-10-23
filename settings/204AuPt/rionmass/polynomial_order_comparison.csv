@@ -1,0 +1,4 @@
+p_terms,degree,n_loo,loo_anchor_species,loo_anchor_policy,mean_residual_keV,rms_residual_keV,median_abs_residual_keV,pull_mean,pull_rms,electronic_uncertainty_complete,error
+2,1,4.0,204Hg77+,retain_in_training,2.3090844020270396,6.824248556534087,2.242623767507723,0.10798139304240065,0.5563749773421274,True,
+3,2,4.0,204Hg77+,retain_in_training,5.816448754144332,9.979897901100376,8.510306539275092,0.1730498655062706,0.5130661540413702,True,
+4,3,,,,,,,,,,Too few non-anchor LOO residuals for N-p validation; reduce p or use more references

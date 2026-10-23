@@ -1,0 +1,24 @@
+{
+  "state_order": [
+    "205mAu77+",
+    "205Au77+"
+  ],
+  "state_mass_excesses_keV": [
+    -18148.11331215781,
+    -19070.202639692005
+  ],
+  "mass_covariance_keV2": [
+    [
+      198.87125922228614,
+      149.08321901649762
+    ],
+    [
+      149.08321901649757,
+      207.17690782060964
+    ]
+  ],
+  "excitation_energy_keV": 922.089327534195,
+  "excitation_standard_deviation_keV": 10.386612971026723,
+  "covariance_source": "settings/205Au77/rionmass/mass_covariance_keV2.csv",
+  "note": "The saved mass covariance is used directly; spectral variance is not added a second time."
+}

@@ -1,0 +1,14 @@
+# Supplementary Table 12 of arXiv:2607.10894 ("Shell-model two-neutron
+# shell gap used in Fig. 3(a)"). Delta_2n(N=126) and Delta_2n(N=124)
+# calculated from the Yuan22 shell-model binding energies (MeV). This is
+# the manuscript's own published theoretical curve, not a re-derivation.
+# Cross-verified against both the PDF text layer and the production
+# plotting workbook's SM_Yuan22_gaps sheet (exact match, all rows).
+Z,element,N,delta2n_N126_MeV,delta2n_N124_MeV
+76,Os,126,3.206,0.599
+77,Ir,126,3.508,0.665
+78,Pt,126,3.522,0.696
+79,Au,126,3.860,0.803
+80,Hg,126,3.958,0.962
+81,Tl,126,4.574,0.785
+82,Pb,126,5.015,0.652

@@ -1,0 +1,1141 @@
+schema_version = 3
+ssa_version = "1.1.0"
+created_utc = "2026-10-20T17:38:56.823910+00:00"
+comparisons = []
+
+[input]
+path = "input_spectrum.npz"
+sha256 = "07c956002b170de983ecdec011d5df797466bee0ce6d83799ef44f9c14eb2551"
+frequency_key = "frequency"
+amplitude_key = "amplitude"
+
+[form_state]
+fit_label = "205Au77+ triplet"
+auto_store = true
+region_hz = [
+    412514880.0,
+    412518960.0,
+]
+active_template_id = 3
+
+[form_state.template]
+name = "205Hg77+ reference (unsmoothed)"
+n_template_boot = 6000
+block_size = "auto"
+random_seed = 12345
+clip_negative = true
+smooth = false
+sg_poly = 3
+resample_factor = 16
+edge_mode = "local_slope_to_zero"
+edge_width_hz = 0.0
+edge_fraction = 0.08
+left_edge_points = 0
+right_edge_points = 0
+left_tail_width_hz = 1.0
+right_tail_width_hz = 300.0
+
+[form_state.fit]
+n_peaks = 3
+init_mus = [
+    412515979.0100205,
+    412517153.77792346,
+    412518311.52020454,
+]
+mu_bounds = [
+    [
+        412515673.71934,
+        412516284.300701,
+    ],
+    [
+        412516848.487243,
+        412517459.068604,
+    ],
+    [
+        412518006.229524,
+        412518616.810885,
+    ],
+]
+background_order = -1
+allow_scale = true
+common_scale = true
+loss = "linear"
+min_separation = 0.0
+separation_penalty_strength = 1000000.0
+
+[form_state.uncertainty]
+block_size = "auto"
+random_seed = 12345
+run_bootstrap = true
+n_boot = 6000
+run_template_propagation = true
+n_template_prop = 3000
+
+[form_state.view_state]
+active_view = 0
+secondary_visible = false
+regions = [
+    [
+        412514880.0,
+        412518960.0,
+    ],
+    [
+        412519343.88120794,
+        412521236.8062584,
+    ],
+]
+harmonics = [
+    1.0,
+    1.0,
+]
+harmonic_expressions = [
+    "1",
+    "1",
+]
+x_ranges = [
+    [
+        412514380.0,
+        412519460.0,
+    ],
+    [
+        412519343.88120794,
+        412521236.8062584,
+    ],
+]
+
+[[templates]]
+id = 0
+region_hz = [
+    412172333.5203673,
+    412177258.9255877,
+]
+harmonic = 1.0
+harmonic_expression = ""
+
+[templates.config]
+name = "208Pb78+ reference (unsmoothed)"
+n_template_boot = 6000
+block_size = "auto"
+random_seed = 12345
+clip_negative = true
+smooth = false
+sg_poly = 3
+resample_factor = 16
+edge_mode = "none"
+edge_width_hz = 0.0
+edge_fraction = 0.08
+left_edge_points = 0
+right_edge_points = 0
+left_tail_width_hz = 500.0
+right_tail_width_hz = 150.0
+
+[templates.verify]
+raw_area = 468.9668220531523
+raw_cog = 412174785.3588757
+raw_std = 382.79916103420027
+q16 = -396.4678725355341
+q50 = 34.76389645581439
+q84 = 392.5031055651308
+n_template_bank = 6000
+
+[[templates]]
+id = 1
+region_hz = [
+    412171893.4799497,
+    412176818.8851701,
+]
+harmonic = 1.0
+harmonic_expression = ""
+
+[templates.config]
+name = "208Pb78+ reference (smoothed)"
+n_template_boot = 6000
+block_size = "auto"
+random_seed = 12345
+clip_negative = true
+smooth = true
+sg_poly = 3
+resample_factor = 16
+edge_mode = "none"
+edge_width_hz = 0.0
+edge_fraction = 0.08
+left_edge_points = 0
+right_edge_points = 0
+left_tail_width_hz = 500.0
+right_tail_width_hz = 150.0
+
+[templates.verify]
+raw_area = 468.96224118150843
+raw_cog = 412174785.3234483
+raw_std = 382.7493922387352
+q16 = -396.1876591408449
+q50 = 35.03705016926146
+q84 = 392.74677295562446
+n_template_bank = 6000
+
+[[templates]]
+id = 2
+region_hz = [
+    412874623.9630375,
+    412876620.6678449,
+]
+harmonic = 1.0
+harmonic_expression = ""
+
+[templates.config]
+name = "202Pt76+ reference (smoothed)"
+n_template_boot = 6000
+block_size = "auto"
+random_seed = 12345
+clip_negative = true
+smooth = true
+sg_poly = 3
+resample_factor = 16
+edge_mode = "none"
+edge_width_hz = 0.0
+edge_fraction = 0.08
+left_edge_points = 0
+right_edge_points = 0
+left_tail_width_hz = 0.0
+right_tail_width_hz = 0.0
+
+[templates.verify]
+raw_area = 0.2206937005046958
+raw_cog = 412875741.49587524
+raw_std = 277.57363326766347
+q16 = -272.26733284733336
+q50 = 22.700076936174835
+q84 = 278.07712316729163
+n_template_bank = 6000
+
+[[templates]]
+id = 3
+region_hz = [
+    412519343.88120794,
+    412521236.8062584,
+]
+harmonic = 1.0
+harmonic_expression = "1"
+
+[templates.config]
+name = "205Hg77+ reference (unsmoothed)"
+n_template_boot = 6000
+block_size = "auto"
+random_seed = 12345
+clip_negative = true
+smooth = false
+sg_poly = 3
+resample_factor = 16
+edge_mode = "local_slope_to_zero"
+edge_width_hz = 0.0
+edge_fraction = 0.08
+left_edge_points = 0
+right_edge_points = 0
+left_tail_width_hz = 1.0
+right_tail_width_hz = 300.0
+
+[templates.verify]
+raw_area = 1.3992138272540677
+raw_cog = 412520623.2184312
+raw_std = 329.2840093012669
+q16 = -332.24876337545385
+q50 = 25.340770617426237
+q84 = 334.6259453186343
+n_template_bank = 6000
+
+[[fits]]
+label = "208Tl78+"
+notes = ""
+template_id = 0
+region_hz = [
+    412166814.6801294,
+    412171740.0853498,
+]
+target_harmonic = 1.0
+view_index = 0
+target_harmonic_expression = ""
+
+[fits.fit_config]
+n_peaks = 1
+background_order = -1
+allow_scale = true
+common_scale = true
+loss = "linear"
+min_separation = 0.0
+separation_penalty_strength = 1000000.0
+
+[fits.uncertainty_config]
+block_size = "auto"
+random_seed = 12345
+run_bootstrap = true
+n_boot = 6000
+run_template_propagation = true
+n_template_prop = 3000
+
+[[fits.verify_rows]]
+label = "208Tl78+"
+component = 0
+template = "208Pb78+ reference (unsmoothed)"
+quality_flag = "red_chi2_gt_2"
+fit_region_lo = 412166840.0
+fit_region_hi = 412171720.0
+template_region_lo = 412172333.5203673
+template_region_hi = 412177258.9255877
+region_lo = 412166840.0
+region_hi = 412171720.0
+template_smooth_nominal = false
+template_resample_factor = 16
+template_left_edge_points = 0
+template_right_edge_points = 0
+template_left_tail_width_hz = 500.0
+template_right_tail_width_hz = 150.0
+n_peaks = 1
+background_order = -1
+loss = "linear"
+mu_fit_Hz = 412169286.9260522
+mu_bootstrap_median_Hz = 412169287.2846246
+mu_bootstrap_minus_Hz = 4.674143135547638
+mu_bootstrap_plus_Hz = 4.921189785003662
+mu_template_median_Hz = 412169288.30155647
+mu_template_minus_Hz = 1.6490820050239563
+mu_template_plus_Hz = 1.6625120639801025
+mu_combined_sigma_Hz = 5.075358832981132
+mu_bound_lo_Hz = nan
+mu_bound_hi_Hz = nan
+min_separation_Hz = 0.0
+mu_bounds_text = ""
+min_observed_separation_Hz = nan
+area_fit = 0.21614772810023342
+scale_fit = 1.0200035551891589
+rms_width_Hz = 390.46111510618215
+width_bootstrap_median_Hz = 389.8629080109124
+width_bootstrap_minus_Hz = 3.9202079549038444
+width_bootstrap_plus_Hz = 3.9392391347429907
+width_template_median_Hz = 394.4398601575417
+width_template_minus_Hz = 3.0125409517008848
+width_template_plus_Hz = 4.319546967569465
+width_combined_sigma_Hz = 5.374253943824861
+q16_Hz = 412168882.5274127
+q50_Hz = 412169322.38535017
+q84_Hz = 412169687.2806153
+sigma68_Hz = 402.3766013085842
+sigma68_minus_Hz = 439.8579374551773
+sigma68_plus_Hz = 364.8952651619911
+delta_mu_prev_fit_Hz = nan
+delta_mu_prev_bootstrap_median_Hz = nan
+delta_mu_prev_bootstrap_minus_Hz = nan
+delta_mu_prev_bootstrap_plus_Hz = nan
+delta_mu_prev_template_median_Hz = nan
+delta_mu_prev_template_minus_Hz = nan
+delta_mu_prev_template_plus_Hz = nan
+delta_mu_prev_combined_sigma_Hz = nan
+area_ratio_to_comp0_fit = nan
+area_ratio_to_comp0_bootstrap_median = nan
+area_ratio_to_comp0_bootstrap_minus = nan
+area_ratio_to_comp0_bootstrap_plus = nan
+area_ratio_to_comp0_template_median = nan
+area_ratio_to_comp0_template_minus = nan
+area_ratio_to_comp0_template_plus = nan
+area_ratio_to_comp0_combined_sigma = nan
+mu_corr_prev_bootstrap = nan
+mu_corr_prev_template = nan
+area_corr_comp0_bootstrap = nan
+area_corr_comp0_template = nan
+target_boot_n_valid = 6000
+template_prop_n_valid = 3000
+template_bank_n = 6000
+red_chi2 = 4.362743332763558
+chi2 = 523.529199931627
+dof = 120
+notes = ""
+template_harmonic = 1.0
+target_harmonic = 1.0
+harmonic_scale_factor = 1.0
+
+[[fits]]
+label = "208Pb78+"
+notes = ""
+template_id = 1
+region_hz = [
+    412171893.4799497,
+    412176818.8851701,
+]
+target_harmonic = 1.0
+view_index = 0
+target_harmonic_expression = ""
+
+[fits.fit_config]
+n_peaks = 1
+background_order = -1
+allow_scale = true
+common_scale = true
+loss = "linear"
+min_separation = 0.0
+separation_penalty_strength = 1000000.0
+
+[fits.uncertainty_config]
+block_size = "auto"
+random_seed = 12345
+run_bootstrap = true
+n_boot = 6000
+run_template_propagation = true
+n_template_prop = 3000
+
+[[fits.verify_rows]]
+label = "208Pb78+"
+component = 0
+template = "208Pb78+ reference (smoothed)"
+quality_flag = "red_chi2_gt_5"
+fit_region_lo = 412171920.0
+fit_region_hi = 412176800.0
+template_region_lo = 412171893.4799497
+template_region_hi = 412176818.8851701
+region_lo = 412171920.0
+region_hi = 412176800.0
+template_smooth_nominal = true
+template_resample_factor = 16
+template_left_edge_points = 0
+template_right_edge_points = 0
+template_left_tail_width_hz = 500.0
+template_right_tail_width_hz = 150.0
+n_peaks = 1
+background_order = -1
+loss = "linear"
+mu_fit_Hz = 412174785.63589513
+mu_bootstrap_median_Hz = 412174785.61570466
+mu_bootstrap_minus_Hz = 0.3574191927909851
+mu_bootstrap_plus_Hz = 0.37372100353240967
+mu_template_median_Hz = 412174785.1017693
+mu_template_minus_Hz = 1.6983109712600708
+mu_template_plus_Hz = 1.3090566396713257
+mu_combined_sigma_Hz = 1.547483920268562
+mu_bound_lo_Hz = nan
+mu_bound_hi_Hz = nan
+min_separation_Hz = 0.0
+mu_bounds_text = ""
+min_observed_separation_Hz = nan
+area_fit = 468.84703677576834
+scale_fit = 0.9986040092762107
+rms_width_Hz = 382.2198239557755
+width_bootstrap_median_Hz = 382.24909190541985
+width_bootstrap_minus_Hz = 0.325294143031158
+width_bootstrap_plus_Hz = 0.296237614469419
+width_template_median_Hz = 387.15907114964125
+width_template_minus_Hz = 3.283191988545809
+width_template_plus_Hz = 4.7623138202928885
+width_combined_sigma_Hz = 4.034738698033585
+q16_Hz = 412174390.0013103
+q50_Hz = 412174820.6240339
+q84_Hz = 412175177.83439726
+sigma68_Hz = 393.91654348373413
+sigma68_minus_Hz = 430.6227236390114
+sigma68_plus_Hz = 357.2103633284569
+delta_mu_prev_fit_Hz = nan
+delta_mu_prev_bootstrap_median_Hz = nan
+delta_mu_prev_bootstrap_minus_Hz = nan
+delta_mu_prev_bootstrap_plus_Hz = nan
+delta_mu_prev_template_median_Hz = nan
+delta_mu_prev_template_minus_Hz = nan
+delta_mu_prev_template_plus_Hz = nan
+delta_mu_prev_combined_sigma_Hz = nan
+area_ratio_to_comp0_fit = nan
+area_ratio_to_comp0_bootstrap_median = nan
+area_ratio_to_comp0_bootstrap_minus = nan
+area_ratio_to_comp0_bootstrap_plus = nan
+area_ratio_to_comp0_template_median = nan
+area_ratio_to_comp0_template_minus = nan
+area_ratio_to_comp0_template_plus = nan
+area_ratio_to_comp0_combined_sigma = nan
+mu_corr_prev_bootstrap = nan
+mu_corr_prev_template = nan
+area_corr_comp0_bootstrap = nan
+area_corr_comp0_template = nan
+target_boot_n_valid = 6000
+template_prop_n_valid = 3000
+template_bank_n = 6000
+red_chi2 = 369.40720261670333
+chi2 = 44328.8643140044
+dof = 120
+notes = ""
+template_harmonic = 1.0
+target_harmonic = 1.0
+harmonic_scale_factor = 1.0
+
+[[fits]]
+label = "202Pt76+"
+notes = ""
+template_id = 2
+region_hz = [
+    412874623.9630375,
+    412876620.6678449,
+]
+target_harmonic = 1.0
+view_index = 0
+target_harmonic_expression = ""
+
+[fits.fit_config]
+n_peaks = 1
+background_order = -1
+allow_scale = true
+common_scale = true
+loss = "linear"
+min_separation = 0.0
+separation_penalty_strength = 1000000.0
+
+[fits.uncertainty_config]
+block_size = "auto"
+random_seed = 12345
+run_bootstrap = true
+n_boot = 6000
+run_template_propagation = true
+n_template_prop = 3000
+
+[[fits.verify_rows]]
+label = "202Pt76+"
+component = 0
+template = "202Pt76+ reference (smoothed)"
+quality_flag = "ok"
+fit_region_lo = 412874640.0
+fit_region_hi = 412876600.0
+template_region_lo = 412874623.9630375
+template_region_hi = 412876620.6678449
+region_lo = 412874640.0
+region_hi = 412876600.0
+template_smooth_nominal = true
+template_resample_factor = 16
+template_left_edge_points = 0
+template_right_edge_points = 0
+template_left_tail_width_hz = 0.0
+template_right_tail_width_hz = 0.0
+n_peaks = 1
+background_order = -1
+loss = "linear"
+mu_fit_Hz = 412875741.6737828
+mu_bootstrap_median_Hz = 412875741.5890517
+mu_bootstrap_minus_Hz = 0.9651657938957214
+mu_bootstrap_plus_Hz = 0.9995374083518982
+mu_template_median_Hz = 412875742.02899706
+mu_template_minus_Hz = 1.3278855681419373
+mu_template_plus_Hz = 1.338466763496399
+mu_combined_sigma_Hz = 1.6560112793513246
+mu_bound_lo_Hz = nan
+mu_bound_hi_Hz = nan
+min_separation_Hz = 0.0
+mu_bounds_text = ""
+min_observed_separation_Hz = nan
+area_fit = 0.22060964611295544
+scale_fit = 0.9985356239447161
+rms_width_Hz = 277.1816588606659
+width_bootstrap_median_Hz = 277.3547602264025
+width_bootstrap_minus_Hz = 0.9586737735052111
+width_bootstrap_plus_Hz = 0.913425669378455
+width_template_median_Hz = 277.63009111919564
+width_template_minus_Hz = 1.7672994430823792
+width_template_plus_Hz = 1.990390460381434
+width_combined_sigma_Hz = 2.099106341674905
+q16_Hz = 412875469.80515176
+q50_Hz = 412875764.3406183
+q84_Hz = 412876019.34369653
+sigma68_Hz = 274.76927238702774
+sigma68_minus_Hz = 294.5354665517807
+sigma68_plus_Hz = 255.00307822227478
+delta_mu_prev_fit_Hz = nan
+delta_mu_prev_bootstrap_median_Hz = nan
+delta_mu_prev_bootstrap_minus_Hz = nan
+delta_mu_prev_bootstrap_plus_Hz = nan
+delta_mu_prev_template_median_Hz = nan
+delta_mu_prev_template_minus_Hz = nan
+delta_mu_prev_template_plus_Hz = nan
+delta_mu_prev_combined_sigma_Hz = nan
+area_ratio_to_comp0_fit = nan
+area_ratio_to_comp0_bootstrap_median = nan
+area_ratio_to_comp0_bootstrap_minus = nan
+area_ratio_to_comp0_bootstrap_plus = nan
+area_ratio_to_comp0_template_median = nan
+area_ratio_to_comp0_template_minus = nan
+area_ratio_to_comp0_template_plus = nan
+area_ratio_to_comp0_combined_sigma = nan
+mu_corr_prev_bootstrap = nan
+mu_corr_prev_template = nan
+area_corr_comp0_bootstrap = nan
+area_corr_comp0_template = nan
+target_boot_n_valid = 6000
+template_prop_n_valid = 3000
+template_bank_n = 6000
+red_chi2 = 1.1476834155539766
+chi2 = 53.9411205310369
+dof = 47
+notes = ""
+template_harmonic = 1.0
+target_harmonic = 1.0
+harmonic_scale_factor = 1.0
+
+[[fits]]
+label = "202Au76+"
+notes = ""
+template_id = 2
+region_hz = [
+    412876523.9033175,
+    412878520.6081249,
+]
+target_harmonic = 1.0
+view_index = 0
+target_harmonic_expression = ""
+
+[fits.fit_config]
+n_peaks = 1
+background_order = -1
+allow_scale = true
+common_scale = true
+loss = "linear"
+min_separation = 0.0
+separation_penalty_strength = 1000000.0
+
+[fits.uncertainty_config]
+block_size = "auto"
+random_seed = 12345
+run_bootstrap = true
+n_boot = 6000
+run_template_propagation = true
+n_template_prop = 3000
+
+[[fits.verify_rows]]
+label = "202Au76+"
+component = 0
+template = "202Pt76+ reference (smoothed)"
+quality_flag = "red_chi2_gt_5"
+fit_region_lo = 412876560.0
+fit_region_hi = 412878520.0
+template_region_lo = 412874623.9630375
+template_region_hi = 412876620.6678449
+region_lo = 412876560.0
+region_hi = 412878520.0
+template_smooth_nominal = true
+template_resample_factor = 16
+template_left_edge_points = 0
+template_right_edge_points = 0
+template_left_tail_width_hz = 0.0
+template_right_tail_width_hz = 0.0
+n_peaks = 1
+background_order = -1
+loss = "linear"
+mu_fit_Hz = 412877623.3265567
+mu_bootstrap_median_Hz = 412877622.5527601
+mu_bootstrap_minus_Hz = 3.6161701679229736
+mu_bootstrap_plus_Hz = 3.483968436717987
+mu_template_median_Hz = 412877623.54853153
+mu_template_minus_Hz = 1.5278108716011047
+mu_template_plus_Hz = 1.435137152671814
+mu_combined_sigma_Hz = 3.8467853202269966
+mu_bound_lo_Hz = nan
+mu_bound_hi_Hz = nan
+min_separation_Hz = 0.0
+mu_bounds_text = ""
+min_observed_separation_Hz = nan
+area_fit = 0.28729885052001103
+scale_fit = 0.979096265537137
+rms_width_Hz = 271.78552327832824
+width_bootstrap_median_Hz = 273.77360321115793
+width_bootstrap_minus_Hz = 3.138364520599737
+width_bootstrap_plus_Hz = 3.468992118898825
+width_template_median_Hz = 272.12655879074737
+width_template_minus_Hz = 1.907179326860728
+width_template_plus_Hz = 2.0078197337016945
+width_combined_sigma_Hz = 3.840064433239707
+q16_Hz = 412877356.7506279
+q50_Hz = 412877645.5521172
+q84_Hz = 412877895.5908295
+sigma68_Hz = 269.4201008081436
+sigma68_minus_Hz = 288.80148935317993
+sigma68_plus_Hz = 250.0387122631073
+delta_mu_prev_fit_Hz = nan
+delta_mu_prev_bootstrap_median_Hz = nan
+delta_mu_prev_bootstrap_minus_Hz = nan
+delta_mu_prev_bootstrap_plus_Hz = nan
+delta_mu_prev_template_median_Hz = nan
+delta_mu_prev_template_minus_Hz = nan
+delta_mu_prev_template_plus_Hz = nan
+delta_mu_prev_combined_sigma_Hz = nan
+area_ratio_to_comp0_fit = nan
+area_ratio_to_comp0_bootstrap_median = nan
+area_ratio_to_comp0_bootstrap_minus = nan
+area_ratio_to_comp0_bootstrap_plus = nan
+area_ratio_to_comp0_template_median = nan
+area_ratio_to_comp0_template_minus = nan
+area_ratio_to_comp0_template_plus = nan
+area_ratio_to_comp0_combined_sigma = nan
+mu_corr_prev_bootstrap = nan
+mu_corr_prev_template = nan
+area_corr_comp0_bootstrap = nan
+area_corr_comp0_template = nan
+target_boot_n_valid = 6000
+template_prop_n_valid = 3000
+template_bank_n = 6000
+red_chi2 = 7.3093461910965845
+chi2 = 343.53927098153946
+dof = 47
+notes = ""
+template_harmonic = 1.0
+target_harmonic = 1.0
+harmonic_scale_factor = 1.0
+
+[[fits]]
+label = "205Hg77+ and 205Tl77+"
+notes = ""
+template_id = 3
+region_hz = [
+    412519343.88120794,
+    412523442.9477839,
+]
+target_harmonic = 1.0
+view_index = 0
+target_harmonic_expression = "1"
+
+[fits.fit_config]
+n_peaks = 2
+init_mus = [
+    412520727.2752607,
+    412522298.7121883,
+]
+mu_bounds = [
+    [
+        412520548.41703856,
+        412520906.1334828,
+    ],
+    [
+        412522119.8539662,
+        412522477.57041043,
+    ],
+]
+background_order = -1
+allow_scale = true
+common_scale = false
+loss = "linear"
+min_separation = 0.0
+separation_penalty_strength = 1000000.0
+
+[fits.uncertainty_config]
+block_size = "auto"
+random_seed = 12345
+run_bootstrap = true
+n_boot = 6000
+run_template_propagation = true
+n_template_prop = 3000
+
+[[fits.verify_rows]]
+label = "205Hg77+ and 205Tl77+"
+component = 0.0
+template = "205Hg77+ reference (unsmoothed)"
+quality_flag = "red_chi2_gt_5"
+fit_region_lo = 412519360.0
+fit_region_hi = 412523440.0
+template_region_lo = 412519343.881208
+template_region_hi = 412521236.806258
+mu_fit_Hz = 412520623.397608
+mu_combined_sigma_Hz = 12.8593051228728
+rms_width_Hz = 329.956927815071
+width_combined_sigma_Hz = 11.8066019008619
+area_fit = 1.40075460783664
+scale_fit = 1.0019823070337
+q16_Hz = 412520290.490225
+q50_Hz = 412520648.788612
+q84_Hz = 412520958.686884
+sigma68_Hz = 334.098329544067
+red_chi2 = 225.57779775278
+target_boot_n_valid = 6000.0
+template_prop_n_valid = 3000.0
+region_lo = 412519360.0
+region_hi = 412523440.0
+template_smooth_nominal = false
+template_resample_factor = 16.0
+template_left_edge_points = 0.0
+template_right_edge_points = 0.0
+template_left_tail_width_hz = 1.0
+template_right_tail_width_hz = 300.0
+n_peaks = 2.0
+background_order = -1.0
+loss = "linear"
+mu_bootstrap_median_Hz = 412520622.860151
+mu_bootstrap_minus_Hz = 12.9591147303581
+mu_bootstrap_plus_Hz = 12.7431455850601
+mu_template_median_Hz = 412520623.230672
+mu_template_minus_Hz = 0.467885911464691
+mu_template_plus_Hz = 0.449026107788086
+mu_bound_lo_Hz = 412520548.417039
+mu_bound_hi_Hz = 412520906.133483
+min_separation_Hz = 0.0
+mu_bounds_text = "412520548.417:412520906.133; 412522119.854:412522477.57"
+min_observed_separation_Hz = 1685.35913395882
+width_bootstrap_median_Hz = 331.09878832076
+width_bootstrap_minus_Hz = 11.088173182829
+width_bootstrap_plus_Hz = 12.5103229972511
+width_template_median_Hz = 329.993555180443
+width_template_minus_Hz = 0.405243483614356
+width_template_plus_Hz = 0.428046274208214
+sigma68_minus_Hz = 358.298386216164
+sigma68_plus_Hz = 309.898272871971
+template_bank_n = 6000.0
+chi2 = 21881.0463820196
+dof = 97.0
+template_harmonic = 1.0
+target_harmonic = 1.0
+harmonic_scale_factor = 1.0
+template_harmonic_expression = "1"
+target_harmonic_expression = "1"
+notes = ""
+
+[[fits.verify_rows]]
+label = "205Hg77+ and 205Tl77+"
+component = 1.0
+template = "205Hg77+ reference (unsmoothed)"
+quality_flag = "red_chi2_gt_5"
+fit_region_lo = 412519360.0
+fit_region_hi = 412523440.0
+template_region_lo = 412519343.881208
+template_region_hi = 412521236.806258
+mu_fit_Hz = 412522308.756742
+mu_combined_sigma_Hz = 7.49328822474357
+rms_width_Hz = 296.402907964698
+width_combined_sigma_Hz = 6.95574199538368
+area_fit = 2.10010160428848
+scale_fit = 0.900088600959509
+delta_mu_prev_fit_Hz = 1685.35913395882
+delta_mu_prev_combined_sigma_Hz = 14.7944836217991
+area_ratio_to_comp0_fit = 1.49926446255417
+area_ratio_to_comp0_combined_sigma = 0.0567722218745426
+q16_Hz = 412522009.703417
+q50_Hz = 412522331.56568
+q84_Hz = 412522609.949741
+sigma68_Hz = 300.123161762953
+red_chi2 = 225.57779775278
+target_boot_n_valid = 6000.0
+template_prop_n_valid = 3000.0
+region_lo = 412519360.0
+region_hi = 412523440.0
+template_smooth_nominal = false
+template_resample_factor = 16.0
+template_left_edge_points = 0.0
+template_right_edge_points = 0.0
+template_left_tail_width_hz = 1.0
+template_right_tail_width_hz = 300.0
+n_peaks = 2.0
+background_order = -1.0
+loss = "linear"
+mu_bootstrap_median_Hz = 412522308.528783
+mu_bootstrap_minus_Hz = 7.4082350730896
+mu_bootstrap_plus_Hz = 7.55133020877838
+mu_template_median_Hz = 412522308.156038
+mu_template_minus_Hz = 0.440456509590149
+mu_template_plus_Hz = 0.458921194076538
+mu_bound_lo_Hz = 412522119.853966
+mu_bound_hi_Hz = 412522477.57041
+min_separation_Hz = 0.0
+mu_bounds_text = "412520548.417:412520906.133; 412522119.854:412522477.57"
+min_observed_separation_Hz = 1685.35913395882
+width_bootstrap_median_Hz = 296.919207447722
+width_bootstrap_minus_Hz = 6.60375312618692
+width_bootstrap_plus_Hz = 7.2645926755838
+width_template_median_Hz = 296.830618285953
+width_template_minus_Hz = 0.524966808829731
+width_template_plus_Hz = 0.569734770544812
+sigma68_minus_Hz = 321.862263381481
+sigma68_plus_Hz = 278.384060144424
+delta_mu_prev_bootstrap_median_Hz = 1685.56354919076
+delta_mu_prev_bootstrap_minus_Hz = 14.8060986030102
+delta_mu_prev_bootstrap_plus_Hz = 14.7798402059079
+delta_mu_prev_template_median_Hz = 1684.93924349546
+delta_mu_prev_template_minus_Hz = 0.206802618503616
+delta_mu_prev_template_plus_Hz = 0.216526257991745
+area_ratio_to_comp0_bootstrap_median = 1.4914526279258
+area_ratio_to_comp0_bootstrap_minus = 0.0553973655823807
+area_ratio_to_comp0_bootstrap_plus = 0.0581395124956845
+area_ratio_to_comp0_template_median = 1.50018905229463
+area_ratio_to_comp0_template_minus = 0.00063409953552096
+area_ratio_to_comp0_template_plus = 0.000676634066606008
+mu_corr_prev_bootstrap = 0.00960714452927592
+mu_corr_prev_template = 0.886702499146383
+area_corr_comp0_bootstrap = -0.0185757290487382
+area_corr_comp0_template = 0.37704336862459
+template_bank_n = 6000.0
+chi2 = 21881.0463820196
+dof = 97.0
+template_harmonic = 1.0
+target_harmonic = 1.0
+harmonic_scale_factor = 1.0
+template_harmonic_expression = "1"
+target_harmonic_expression = "1"
+notes = ""
+
+[[fits]]
+label = "205Au77+ triplet"
+notes = ""
+template_id = 3
+region_hz = [
+    412514880.0,
+    412518960.0,
+]
+target_harmonic = 1.0
+view_index = 0
+target_harmonic_expression = "1"
+
+[fits.fit_config]
+n_peaks = 3
+init_mus = [
+    412515979.0100205,
+    412517153.77792346,
+    412518311.52020454,
+]
+mu_bounds = [
+    [
+        412515673.71934,
+        412516284.300701,
+    ],
+    [
+        412516848.487243,
+        412517459.068604,
+    ],
+    [
+        412518006.229524,
+        412518616.810885,
+    ],
+]
+background_order = -1
+allow_scale = true
+common_scale = true
+loss = "linear"
+min_separation = 0.0
+separation_penalty_strength = 1000000.0
+
+[fits.uncertainty_config]
+block_size = "auto"
+random_seed = 12345
+run_bootstrap = true
+n_boot = 6000
+run_template_propagation = true
+n_template_prop = 3000
+
+[[fits.verify_rows]]
+label = "205Au77+ triplet"
+component = 0.0
+template = "205Hg77+ reference (unsmoothed)"
+quality_flag = "red_chi2_gt_5"
+fit_region_lo = 412514880.0
+fit_region_hi = 412518960.0
+template_region_lo = 412519343.881208
+template_region_hi = 412521236.806258
+mu_fit_Hz = 412516010.090638
+mu_combined_sigma_Hz = 7.13388308317399
+rms_width_Hz = 332.662044823877
+width_combined_sigma_Hz = 4.46369292883472
+area_fit = 0.240568818095368
+scale_fit = 1.01019695310653
+q16_Hz = 412515674.45395
+q50_Hz = 412516035.689807
+q84_Hz = 412516348.128748
+sigma68_Hz = 336.83739939332
+red_chi2 = 7.879599102537
+target_boot_n_valid = 6000.0
+template_prop_n_valid = 3000.0
+region_lo = 412514880.0
+region_hi = 412518960.0
+template_smooth_nominal = false
+template_resample_factor = 16.0
+template_left_edge_points = 0.0
+template_right_edge_points = 0.0
+template_left_tail_width_hz = 1.0
+template_right_tail_width_hz = 300.0
+n_peaks = 3.0
+background_order = -1.0
+loss = "linear"
+mu_bootstrap_median_Hz = 412516010.707449
+mu_bootstrap_minus_Hz = 7.19064152240753
+mu_bootstrap_plus_Hz = 7.03067117929459
+mu_template_median_Hz = 412516010.090638
+mu_template_minus_Hz = 0.529123961925507
+mu_template_plus_Hz = 0.621274411678314
+mu_bound_lo_Hz = 412515673.71934
+mu_bound_hi_Hz = 412516284.300701
+min_separation_Hz = 0.0
+mu_bounds_text = "412515673.719:412516284.301; 412516848.487:412517459.069; 412518006.23:412518616.811"
+min_observed_separation_Hz = 1024.81671148539
+width_bootstrap_median_Hz = 332.078895651864
+width_bootstrap_minus_Hz = 4.25467574517359
+width_bootstrap_plus_Hz = 4.56678265471487
+width_template_median_Hz = 332.5448247772
+width_template_minus_Hz = 0.678958326207294
+width_template_plus_Hz = 0.692205395145436
+sigma68_minus_Hz = 361.235857665539
+sigma68_plus_Hz = 312.438941121101
+template_bank_n = 6000.0
+chi2 = 756.441513843552
+dof = 96.0
+template_harmonic = 1.0
+target_harmonic = 1.0
+harmonic_scale_factor = 1.0
+template_harmonic_expression = "1"
+target_harmonic_expression = "1"
+notes = ""
+
+[[fits.verify_rows]]
+label = "205Au77+ triplet"
+component = 1.0
+template = "205Hg77+ reference (unsmoothed)"
+quality_flag = "red_chi2_gt_5"
+fit_region_lo = 412514880.0
+fit_region_hi = 412518960.0
+template_region_lo = 412519343.881208
+template_region_hi = 412521236.806258
+mu_fit_Hz = 412517034.907349
+mu_combined_sigma_Hz = 7.81703221640942
+rms_width_Hz = 332.662044823877
+width_combined_sigma_Hz = 4.46369292883472
+area_fit = 0.198875723244404
+scale_fit = 1.01019695310653
+delta_mu_prev_fit_Hz = 1024.81671148539
+delta_mu_prev_combined_sigma_Hz = 8.57036322211255
+area_ratio_to_comp0_fit = 0.826689530334575
+area_ratio_to_comp0_combined_sigma = 0.0175950130680949
+q16_Hz = 412516699.270661
+q50_Hz = 412517060.506519
+q84_Hz = 412517372.94546
+sigma68_Hz = 336.83739939332
+red_chi2 = 7.879599102537
+target_boot_n_valid = 6000.0
+template_prop_n_valid = 3000.0
+region_lo = 412514880.0
+region_hi = 412518960.0
+template_smooth_nominal = false
+template_resample_factor = 16.0
+template_left_edge_points = 0.0
+template_right_edge_points = 0.0
+template_left_tail_width_hz = 1.0
+template_right_tail_width_hz = 300.0
+n_peaks = 3.0
+background_order = -1.0
+loss = "linear"
+mu_bootstrap_median_Hz = 412517035.037384
+mu_bootstrap_minus_Hz = 7.80151730775833
+mu_bootstrap_plus_Hz = 7.7761402130127
+mu_template_median_Hz = 412517034.885797
+mu_template_minus_Hz = 0.667376160621643
+mu_template_plus_Hz = 0.65948361158371
+mu_bound_lo_Hz = 412516848.487243
+mu_bound_hi_Hz = 412517459.068604
+min_separation_Hz = 0.0
+mu_bounds_text = "412515673.719:412516284.301; 412516848.487:412517459.069; 412518006.23:412518616.811"
+min_observed_separation_Hz = 1024.81671148539
+width_bootstrap_median_Hz = 332.078895651864
+width_bootstrap_minus_Hz = 4.25467574517359
+width_bootstrap_plus_Hz = 4.56678265471487
+width_template_median_Hz = 332.5448247772
+width_template_minus_Hz = 0.678958326207294
+width_template_plus_Hz = 0.692205395145436
+sigma68_minus_Hz = 361.235857665539
+sigma68_plus_Hz = 312.438941121101
+delta_mu_prev_bootstrap_median_Hz = 1024.33945533633
+delta_mu_prev_bootstrap_minus_Hz = 8.61671725630765
+delta_mu_prev_bootstrap_plus_Hz = 8.51493737339979
+delta_mu_prev_template_median_Hz = 1024.76883542538
+delta_mu_prev_template_minus_Hz = 0.290207746028955
+delta_mu_prev_template_plus_Hz = 0.267387702465157
+area_ratio_to_comp0_bootstrap_median = 0.826145381464451
+area_ratio_to_comp0_bootstrap_minus = 0.0172825713266012
+area_ratio_to_comp0_bootstrap_plus = 0.0178919198097057
+area_ratio_to_comp0_template_median = 0.82663806952216
+area_ratio_to_comp0_template_minus = 0.000563824665153812
+area_ratio_to_comp0_template_plus = 0.000481695668262616
+mu_corr_prev_bootstrap = 0.356304874243766
+mu_corr_prev_template = 0.911128192550002
+area_corr_comp0_bootstrap = -0.00710043616978246
+area_corr_comp0_template = 0.125644686292582
+template_bank_n = 6000.0
+chi2 = 756.441513843552
+dof = 96.0
+template_harmonic = 1.0
+target_harmonic = 1.0
+harmonic_scale_factor = 1.0
+template_harmonic_expression = "1"
+target_harmonic_expression = "1"
+notes = ""
+
+[[fits.verify_rows]]
+label = "205Au77+ triplet"
+component = 2.0
+template = "205Hg77+ reference (unsmoothed)"
+quality_flag = "red_chi2_gt_5"
+fit_region_lo = 412514880.0
+fit_region_hi = 412518960.0
+template_region_lo = 412519343.881208
+template_region_hi = 412521236.806258
+mu_fit_Hz = 412518096.925306
+mu_combined_sigma_Hz = 92.3422697266566
+rms_width_Hz = 332.662044823877
+width_combined_sigma_Hz = 4.46369292883472
+area_fit = 0.01430943058844
+scale_fit = 1.01019695310653
+delta_mu_prev_fit_Hz = 1062.01795619726
+delta_mu_prev_combined_sigma_Hz = 88.0569502976957
+area_ratio_to_comp0_fit = 0.0594816514531296
+area_ratio_to_comp0_combined_sigma = 0.0128007192483466
+q16_Hz = 412517761.288617
+q50_Hz = 412518122.524475
+q84_Hz = 412518434.963416
+sigma68_Hz = 336.83739939332
+red_chi2 = 7.879599102537
+target_boot_n_valid = 6000.0
+template_prop_n_valid = 3000.0
+region_lo = 412514880.0
+region_hi = 412518960.0
+template_smooth_nominal = false
+template_resample_factor = 16.0
+template_left_edge_points = 0.0
+template_right_edge_points = 0.0
+template_left_tail_width_hz = 1.0
+template_right_tail_width_hz = 300.0
+n_peaks = 3.0
+background_order = -1.0
+loss = "linear"
+mu_bootstrap_median_Hz = 412518093.035232
+mu_bootstrap_minus_Hz = 86.0137903690338
+mu_bootstrap_plus_Hz = 98.5406498908997
+mu_template_median_Hz = 412518097.218221
+mu_template_minus_Hz = 3.4632768034935
+mu_template_plus_Hz = 3.4676461815834
+mu_bound_lo_Hz = 412518006.229524
+mu_bound_hi_Hz = 412518616.810885
+min_separation_Hz = 0.0
+mu_bounds_text = "412515673.719:412516284.301; 412516848.487:412517459.069; 412518006.23:412518616.811"
+min_observed_separation_Hz = 1024.81671148539
+width_bootstrap_median_Hz = 332.078895651864
+width_bootstrap_minus_Hz = 4.25467574517359
+width_bootstrap_plus_Hz = 4.56678265471487
+width_template_median_Hz = 332.5448247772
+width_template_minus_Hz = 0.678958326207294
+width_template_plus_Hz = 0.692205395145436
+sigma68_minus_Hz = 361.235857665539
+sigma68_plus_Hz = 312.438941121101
+delta_mu_prev_bootstrap_median_Hz = 1059.16456913948
+delta_mu_prev_bootstrap_minus_Hz = 80.7854572534561
+delta_mu_prev_bootstrap_plus_Hz = 95.2181301093101
+delta_mu_prev_template_median_Hz = 1062.33877044916
+delta_mu_prev_template_minus_Hz = 3.14891034841548
+delta_mu_prev_template_plus_Hz = 3.0835224318505
+area_ratio_to_comp0_bootstrap_median = 0.0585819432141461
+area_ratio_to_comp0_bootstrap_minus = 0.0122290015449818
+area_ratio_to_comp0_bootstrap_plus = 0.0133705584593339
+area_ratio_to_comp0_template_median = 0.059571745954397
+area_ratio_to_comp0_template_minus = 0.000151614135253907
+area_ratio_to_comp0_template_plus = 0.000158515975185923
+mu_corr_prev_bootstrap = 0.220382403173744
+mu_corr_prev_template = 0.470598432784322
+area_corr_comp0_bootstrap = -0.0678889221109748
+area_corr_comp0_template = -0.80827321943875
+template_bank_n = 6000.0
+chi2 = 756.441513843552
+dof = 96.0
+template_harmonic = 1.0
+target_harmonic = 1.0
+harmonic_scale_factor = 1.0
+template_harmonic_expression = "1"
+target_harmonic_expression = "1"
+notes = ""

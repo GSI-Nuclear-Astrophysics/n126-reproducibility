@@ -1,0 +1,51 @@
+{
+  "padding_hz": 2000.0,
+  "cluster_gap_hz": 20000.0,
+  "spectrum_display_defaults": {
+    "label_fontsize_pt": 7.0,
+    "frequency_axis_label": "Frequency (MHz)"
+  },
+  "figure2c": {
+    "label_fontsize_pt": 7.0,
+    "show_harmonics": false,
+    "frequency_axis_label": "Frequency (MHz)"
+  },
+  "figure2de": {
+    "template_data_padding_hz": 200.0,
+    "doublet_xlim_mhz": [412.5147, 412.51775],
+    "fit_parameters_file": "inputs/spectra/figure2e_display_parameters.json",
+    "panel_width_ratios": [1.15, 1.0],
+    "component_label_fontsize_pt": 7.0
+  },
+  "extended_data": {
+    "203Pt": {
+      "segments_mhz": [
+        [412.6560, 412.66485227019245],
+        [414.21963460707246, 414.22507822205404]
+      ]
+    }
+  },
+  "settings": [
+    {
+      "name": "205Au77",
+      "title": "$^{205}$Au$^{77+}$ setting",
+      "segments_mhz": [
+        [412.167286926053, 412.1767856358942],
+        [412.5140100906384, 412.5242],
+        [412.8737416737824, 412.87962332655593]
+      ]
+    },
+    {
+      "name": "203Pt",
+      "title": "$^{203}$Pt$^{77+}$ setting"
+    },
+    {
+      "name": "204AuPt",
+      "title": "$^{204}$Au$^{77+}$ / $^{204}$Pt$^{77+}$ setting"
+    },
+    {
+      "name": "206Au",
+      "title": "$^{206}$Au$^{78+}$ setting"
+    }
+  ]
+}

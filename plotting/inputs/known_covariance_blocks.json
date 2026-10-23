@@ -1,0 +1,19 @@
+[
+  {
+    "species_ids": [
+      "204Au77+",
+      "204Pt77+"
+    ],
+    "covariance_keV2": [
+      [
+        6.863124701803116,
+        3.7917874985326585
+      ],
+      [
+        3.7917874985326585,
+        89.70476793129927
+      ]
+    ],
+    "source": "Saved common 204AuPt calibration; other unreported cross-setting covariance is zero."
+  }
+]

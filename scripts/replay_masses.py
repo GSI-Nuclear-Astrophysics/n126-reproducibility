@@ -111,7 +111,6 @@ def main():
     stage1 = read_csv(output / '201Pt_direct/unknown_masses_polynomial.csv').set_index('species_id')
     stage2 = read_csv(output / '206Au/unknown_masses_polynomial.csv').set_index('species_id')
     assert abs(stage1.loc['206Au78+', 'ME_state_keV'] - stage2.loc['206Au78+', 'ME_state_keV']) < 1e-4
-    # Reinsertion changes the propagated uncertainty slightly, below the reported precision.
     assert abs(stage1.loc['206Au78+', 'ME_total_err_keV'] - stage2.loc['206Au78+', 'ME_total_err_keV']) < .002
     summary = {'passed': True, 'frequencies_regenerated': args.frequency_root is not None,
                'calibrations': reports, '206Au_stages_agree': True}

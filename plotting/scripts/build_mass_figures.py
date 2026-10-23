@@ -1,4 +1,4 @@
-"""Recalculate the Nature mass figures from frozen author and AME inputs."""
+"""Recalculate the Nature mass figures."""
 
 from __future__ import annotations
 

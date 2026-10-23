@@ -1,0 +1,7 @@
+{
+  "reference": "python:3.10.4-slim-bullseye@sha256:b4473ae501f273874a4379f489ea0270dd4dd479d26c72d6d520fb4e717493c6",
+  "platform": "linux/amd64",
+  "manifest_sha256": "sha256:b4473ae501f273874a4379f489ea0270dd4dd479d26c72d6d520fb4e717493c6",
+  "config_sha256": "sha256:56cb06bdaedef05c7635adfc1baa26c541a3044c4b814632fd0139377a7397c2",
+  "python_version": "3.10.4"
+}

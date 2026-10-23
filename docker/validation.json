@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-23",
+  "execution": "native Docker",
+  "docker_engine": "28.3.3",
+  "platform": "linux/amd64",
+  "python": "3.10.4",
+  "network": "none",
+  "user": "non-root (UID/GID 1000)",
+  "base_image": "python:3.10.4-slim-bullseye@sha256:b4473ae501f273874a4379f489ea0270dd4dd479d26c72d6d520fb4e717493c6",
+  "dependency_lock_sha256": "24e87195e9b99b46496cb9e6abdffc75294481ccbac518fc91ea2d83edf36b2e",
+  "package_count": 30,
+  "passed": true,
+  "spectral_fits": 18,
+  "frequency_observables": 24,
+  "calibration_configurations": 5,
+  "derived_observables": {
+    "passed": true,
+    "mass_primitives": 103,
+    "observables": 81,
+    "independent_shell_gap_checks": 55,
+    "independent_proton_neutron_checks": 17,
+    "ground_state_mass_budgets_checked": 5,
+    "gold_Delta1n_keV": 3048.32425683526,
+    "gold_Delta1n_sigma_keV": 29.990687689165924
+  },
+  "analysis_fingerprint": {
+    "sha256": "48c0cb053b91830430e8fc7d862c193489ac3ce09271b2c6ccb1fb392533a728",
+    "files": 192
+  },
+  "fingerprint_scope": "settings and plotting files, excluding build directories and READMEs, plus the five scientific replay/export/verification scripts"
+}

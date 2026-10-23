@@ -58,3 +58,5 @@ PDF and SVG exports are accompanied by 600-dpi PNGs. Extended Data also has TIFF
 | RionID | Original ion identification; assignments are frozen here | [10.5281/zenodo.8169341](https://doi.org/10.5281/zenodo.8169341) |
 
 Only the first two packages are needed to replay this archive. Production and transmission simulations and the upstream identification search are outside the processed-spectrum reproduction boundary.
+
+The published SchottkySA and RionMASS wheels are preserved in `docker/wheels/`. The complete container dependency set, including download locations and SHA-256 hashes, is recorded in `docker/wheels.json`. See `docker/README.md` for offline installation and container use.

@@ -1,0 +1,10 @@
+.git
+.venv
+build
+plotting/build
+**/__pycache__
+**/*.pyc
+dist/*
+!dist/wheelhouse
+dist/wheelhouse/*
+!dist/wheelhouse/*.whl

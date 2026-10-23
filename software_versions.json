@@ -29,5 +29,11 @@
     "atomic_mass_energy_MeV": 931.49410372,
     "electron_mass_energy_MeV": 0.51099895069
   },
-  "provenance_note": "Application releases are preserved by their public version DOI and wheel hash. Full source repositories and build caches are not duplicated here."
+  "provenance_note": "Published application wheels are preserved in docker/wheels/ with their public version DOIs and hashes. Full dependency bundles and container images are release artifacts in the ignored dist/ directory.",
+  "container": {
+    "base_image": "python:3.10.4-slim-bullseye@sha256:b4473ae501f273874a4379f489ea0270dd4dd479d26c72d6d520fb4e717493c6",
+    "platform": "linux/amd64",
+    "dependency_lock": "docker/requirements-linux-amd64.lock",
+    "wheel_manifest": "docker/wheels.json"
+  }
 }

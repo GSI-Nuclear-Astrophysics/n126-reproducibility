@@ -35,6 +35,10 @@ To check the archive without rerunning the fits:
 python scripts/reproduce.py --verify-only
 ```
 
+## Container and offline use
+
+A pinned Python 3.10.4 container runs both analysis packages and the complete study workflow. Its dependency lock includes all 30 packages and wheel hashes. See [the container instructions](docker/README.md) for building, running and using the offline release archives. Large installation bundles and image archives are kept outside Git in `dist/`.
+
 ## Where to look
 
 | Path | Contents |
@@ -46,6 +50,7 @@ python scripts/reproduce.py --verify-only
 | `scripts/` | Spectral replay, mass calibration, source-data export and independent numerical checks |
 | `docs/analysis.md` | Analysis choices, covariance conventions and reproduction boundary |
 | `docs/data.md` | File formats, units, figure mapping and input attribution |
+| `docker/` | Pinned container build, dependency lock, wheel manifest and runtime checks |
 | `software_versions.json` | Archived software versions, wheel hashes and numerical constants |
 | `provenance/` | Input origins and file checksums |
 

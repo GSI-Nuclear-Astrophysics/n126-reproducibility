@@ -1,6 +1,6 @@
-# N=126 platinum and gold masses
+# Reproducibility archive for the Nature article: "Masses of Pt and Au nuclei reveal enhanced N=126 shell strength"
 
-Data and scripts supporting *Precision masses of neutron-rich platinum and gold nuclei reveal enhanced N=126 shell strength below doubly magic 208Pb*.
+Data and scripts supporting the Nature article *Masses of Pt and Au nuclei reveal enhanced N=126 shell strength* https://doi.org/10.1038/s41586-026-11467-7.
 
 The analysis starts from the selected, processed Schottky spectra. It reproduces the frequency fits, local mass calibrations, mass filters, uncertainty propagation and data figures. The manuscript, correspondence and working drafts are kept separately.
 
